@@ -148,7 +148,7 @@ export const points: Point[] = [
     refCourrier: C19 + ' - Prix des menus', titre: 'L’instabilité des prix des menus',
     positionService: '',
     reponseCourte:
-      'Le prix d\'un repas est libre (art. L. 410-2 c. com.), le prix de carte du Menu Demi Lune est unique et stable à 45,00 € sur les trois exercices, la « multitude de prix » est la conversion de tablées au forfait dont le total est conservé au centime (61 notes, 6 728,50 € supprimés = 6 728,49 € encaissés), le tableau du service est mal daté et à 60,7 % au prix de carte, les glaces sont un changement de tarif du 05/05/2023, et le service, qui juge le mécanisme « logique », n\'a jamais chiffré ce grief.',
+      'Le grief J repose sur deux tableaux tirés de l\'annexe D-2 (exercice 2023-2024) et sur la lecture des cartes de l\'exercice clos le 31 mars 2025. Le Menu Demi Lune est vendu au prix unitaire de 45,00 €, le prix que le service lit sur la carte, pour 507,5 unités sur 839,5 (60,5 %), 231 jours sur 303. Pour chacune des 171 additions à un autre prix, le montant enregistré est celui de ses règlements et du journal de TVA de la caisse ; 61 d\'entre elles reprennent la somme d\'une suite de suppressions. Les glaces suivent un changement de tarif daté. Tous menus et formules confondus, 91,0 % des unités sont vendues à un prix qui revient au moins 20 jours dans l\'exercice. Le service ne dit pas en quoi cette diversité de prix établirait une recette non enregistrée, et il ne rattache à ce grief aucun montant.',
     statut: 'demonte',
   },
   {

@@ -26,6 +26,12 @@
    "numero": 1
   },
   {
+   "kind": "alerte",
+   "couleur": "orange",
+   "titre": "Page de la réponse du 10 juillet 2026",
+   "texte": "Page de la réponse du 10 juillet 2026, avec ses chiffres d'alors (établis sur l'annexe B), remplacée par la réponse n° 2 (point 2.9) : [L'instabilité des prix des menus](/reponse-2/instabilite-prix-menus)."
+  },
+  {
    "kind": "paragraphe",
    "texte": "Le service releve que, sur la carte, le Menu Demi Lune est affiche a **45,00 €**, mais que les donnees de caisse font apparaitre une **multitude de prix differents** pour ce meme menu (d'environ 24 € a 90 €). Il en deduit que la comptabilite serait **non sincere**."
   },
@@ -46,17 +52,17 @@
   },
   {
    "kind": "paragraphe",
-   "texte": "C'est aussi pourquoi ce grief et celui des **« suppressions de notes »** designent **les memes lignes de caisse** : les suppressions presumees etre des recettes effacees sont, pour une part, exactement ces conversions au forfait. La preuve est **arithmetique et se verifie ticket par ticket** : la **somme des lignes supprimees egale, au centime, le total du menu re-saisi**, lui-meme **integralement encaisse** et porte au chiffre d'affaires. Rien n'est retire sans contrepartie."
+   "texte": "C'est aussi pourquoi ce grief et celui des **« suppressions de notes »** designent **les memes lignes de caisse** : les suppressions presumees etre des recettes effacees sont, pour une part, exactement ces conversions au forfait. La preuve est **arithmetique et se verifie ticket par ticket** : la **somme des lignes supprimees egale, au centime, le total du menu re-saisi**, lui-meme **integralement encaisse** et porte au chiffre d'affaires."
   },
   {
    "kind": "alerte",
    "couleur": "blue",
    "titre": "Deja demontre, exemples dates a l'appui",
-   "texte": "Les conversions au forfait sont mesurées dans la page [Les suppressions de notes](/reponse-2/suppressions-de-notes) (point 2.2.4 d) : 133 suites, selon une règle stricte, sans prétendre à l’exhaustivité."
+   "texte": "Les conversions au forfait sont mesurées dans la page [Les suppressions de notes](/reponse-2/suppressions-de-notes) (point 2.2.4 d) : 133 suites, selon une règle stricte, sans prétendre en donner un relevé complet."
   },
   {
    "kind": "paragraphe",
-   "texte": "Voici **un exemple par mois** sur la periode controlee (**25 mois**), repris directement de la caisse et **limites au Menu Demi Lune** (la liste exhaustive de toutes les conversions est dans la piece jointe). A gauche, les lignes a la carte supprimees ; a droite, la note encaissee, qui ne contient plus qu'un « Menu Demi Lune » au prix personnalise. On lit directement l'egalite : **somme des suppressions = total du menu**. Le prix personnalise par couvert (de **15,20 €** a **66,30 €** selon l'addition) n'est que le total consomme rapporte au couvert : voila l'origine concrete de la « multitude de prix »."
+   "texte": "Voici **un exemple par mois** sur la periode controlee (**25 mois**), repris directement de la caisse et **limites au Menu Demi Lune** (la liste des conversions est dans la piece jointe). A gauche, les lignes a la carte supprimees ; a droite, la note encaissee, qui ne contient plus qu'un « Menu Demi Lune » au prix personnalise. On lit directement l'egalite : **somme des suppressions = total du menu**. Le prix personnalise par couvert (de **15,20 €** a **66,30 €** selon l'addition) n'est que le total consomme rapporte au couvert : voila l'origine concrete de la « multitude de prix »."
   },
   {
    "kind": "paragraphe",
@@ -1640,7 +1646,7 @@
   },
   {
    "kind": "piecejointe",
-   "intro": "Prix catalogue par periode (stable) et liste exhaustive des prix personnalises du Menu Demi Lune avec leurs occurrences et montants.",
+   "intro": "Prix catalogue par periode (stable) et liste des prix personnalises du Menu Demi Lune avec leurs occurrences et montants.",
    "fichiers": [
     {
      "fichier": "pieces-defense/RF-prix-menu-demi-lune.xlsx",

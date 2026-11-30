@@ -7,7 +7,7 @@
  },
  "entete": {
   "positionService": "Le service écrit qu’il « soit possible que la société puisse proposer des menus à prix personnalisé », mais juge l’argument « tardif » : il n’a jamais été évoqué lors des nombreux échanges intervenus sur place avec les dirigeants, notamment sur les prix. Il oppose ensuite les obligations d’archivage du BOI-TVA-DECLA-30-10-30, qu’il cite in extenso (périodicité au maximum annuelle, date certaine, intégrité, format ouvert, notice en français, traçabilité de la purge). Il constate enfin qu’un numéro d’identification unique existe bien dans les fichiers reglement.xls, ticket ligne.xls, ticket.xls et tva.xls, mais qu’il est différent dans tpvevenement.xls, ce qui le prive d’une traçabilité certaine des suppressions. Il en conclut que le motif de rejet de comptabilité « apparait comme parfaitement valable ».",
-  "reponseCourte": "Le service écrit qu’il « soit possible que la société puisse proposer des menus à prix personnalisé », puis répond sur l’archivage et sur un identifiant qui existe : il ne discute aucun des cinq tableaux de prix par période, qui établissent 594 menus facturés au forfait sur 10 098, tous encaissés et déclarés.",
+  "reponseCourte": "Le service écrit qu’il « soit possible que la société puisse proposer des menus à prix personnalisé », puis répond sur l’archivage et sur un identifiant qui existe : il ne discute aucun des cinq tableaux de prix par période, qui établissent 594 menus facturés au forfait sur 10 098, tous encaissés.",
   "enjeu": "Motif n° 2 du rejet de comptabilité : les factures sans détail",
   "statut": "demonte"
  },
@@ -18,6 +18,12 @@
    "numero": 1,
    "titre": "Ce que soutient l’administration",
    "sousTitre": "Partie « B- LES FACTURES SANS DETAIL (Menus à Prix personnalisé) », p. 18 à 20 du courrier du 04/09/2026"
+  },
+  {
+   "kind": "alerte",
+   "couleur": "orange",
+   "titre": "Contre-analyse antérieure",
+   "texte": "Contre-analyse de la réponse du 4 septembre 2026, avec ses chiffres d'alors ; pour les menus vendus à un autre prix que leur prix récurrent, voir la réponse n° 2 (point 2.9) : [L'instabilité des prix des menus](/reponse-2/instabilite-prix-menus)."
   },
   {
    "kind": "titre",
@@ -118,7 +124,7 @@
   },
   {
    "kind": "paragraphe",
-   "texte": "Le service qualifie d’abord les pièces reçues : « Les données de caisse qui ont été fournies le 13 Mars 2026 sont des fichiers EXCEL qui indiquent jour après jour, des numéros de note pour les tables qui auraient été utilisées » (p. 20). Il admet ensuite l’existence de l’identifiant : « Il existe bien un numéro d’identification UNIQUE pour chaque note, et dans une colonne spécifique, un « numéro d’identification » mais seulement pour les fichiers » qu’il énumère (p. 20)."
+   "texte": "Le service qualifie d’abord les pièces reçues : « Les données de caisse qui ont été fournies le 13 Mars 2026 sont des fichiers EXCEL qui indiquent jour après jour, des numéros de note pour les tables qui auraient été utilisées » (p. 20). Il écrit ensuite : « Il existe bien un numéro d’identification UNIQUE pour chaque note, et dans une colonne spécifique, un « numéro d’identification » mais seulement pour les fichiers » qu’il énumère (p. 20)."
   },
   {
    "kind": "tableau",
@@ -248,7 +254,7 @@
   },
   {
    "kind": "paragraphe",
-   "texte": "Le service qualifie de « tardif » (p. 19) un moyen présenté dans les observations du contribuable. C’est l’objet même de la procédure contradictoire. L’article L. 57 du livre des procédures fiscales impose à l’administration d’adresser « une proposition de rectification motivée lui permettant de formuler ses observations ou son acceptation » ([LPF, art. L. 57](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000022177777)), et l’article R.* 57-1 précise que l’administration « invite, en même temps, le contribuable à faire parvenir son acceptation ou ses observations dans un délai de trente jours à compter de la réception de la proposition » ([LPF, art. R.* 57-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019271343)). Le mémoire du 10 juillet 2026 a été déposé dans ce délai."
+   "texte": "Le service qualifie de « tardif » (p. 19) un moyen présenté dans les observations du contribuable sur la proposition de rectification."
   },
   {
    "kind": "paragraphe",
@@ -256,7 +262,7 @@
   },
   {
    "kind": "paragraphe",
-   "texte": "Le service n’indique du reste ni la date, ni la teneur de la question qui aurait été posée aux dirigeants sur les prix négociés des menus de groupe, et ne renvoie à aucun compte rendu d’entrevue. Surtout, la qualification de « tardif » ne dispense pas de l’examen : le dernier alinéa de l’article L. 57 dispose que « lorsque l’administration rejette les observations du contribuable sa réponse doit également être motivée ». Le service l’admet implicitement puisqu’il déclare retenir l’argument (p. 19), avant de ne jamais le discuter."
+   "texte": "Le service n’indique du reste ni la date, ni la teneur de la question qui aurait été posée aux dirigeants sur les prix négociés des menus de groupe, et ne renvoie à aucun compte rendu d’entrevue. Il poursuit : « Toutefois, même si le service retenait à présent, cet argument tardif, cette position amène des interrogations légitimes que la réponse ne semble pas aborder. » (p. 19)."
   },
   {
    "kind": "titre",
@@ -321,7 +327,7 @@
     ],
     [
      {
-      "v": "La recette correspondante a-t-elle été encaissée et déclarée ?"
+      "v": "La recette correspondante a-t-elle été encaissée ?"
      },
      {
       "v": "Non examinée"
@@ -381,9 +387,9 @@
      "couleur": "blue"
     },
     {
-     "label": "Menu Demi Lune au forfait",
-     "valeur": "39,6 %",
-     "sub": "332 menus sur 839, 14 118 € : c’est ce menu haut de gamme qui explique l’« instabilité des prix »",
+     "label": "Menu Demi Lune à un autre prix que 45,00 €",
+     "valeur": "39,5 %",
+     "sub": "332 menus sur 839,5, 14 117,53 € : voir la réponse n° 2, point 2.9",
      "couleur": "gold"
     }
    ]
@@ -576,7 +582,7 @@
   },
   {
    "kind": "paragraphe",
-   "texte": "Facturer une tablée au forfait est une pratique commerciale licite : un groupe, un comité d’entreprise ou un repas d’événement demande un prix par convive et une facture sans le détail des plats. Le serveur supprime alors les lignes de plats et saisit le menu au prix convenu. La recette est encaissée, enregistrée sur la note, portée au ticket Z, déclarée à la TVA au taux applicable. Il n’y a ni recette dissimulée, ni écriture manquante : seulement un prix de vente différent du prix affiché, ce qu’aucun texte n’interdit."
+   "texte": "Un groupe, un comité d’entreprise ou un repas d’événement peut demander un prix par convive et une facture sans le détail des plats. Le serveur supprime alors les lignes de plats et saisit le menu à un autre prix que celui de la carte. La recette est encaissée, enregistrée sur la note et portée au ticket Z."
   },
   {
    "kind": "titre",
@@ -676,17 +682,7 @@
   },
   {
    "kind": "paragraphe",
-   "texte": "Le service écrit qu’il « soit possible que la société puisse proposer des menus à prix personnalisé » et ne conteste aucun des chiffres produits : 9 504 menus vendus au prix catalogue, 594 facturés au forfait pour 21 433 €, la totalité encaissée et déclarée. Le motif B ne repose donc plus que sur un texte relatif à l’archivage, qui ne concerne ni les prix ni le contribuable, et sur un identifiant qui existe et permet le rapprochement. Faute de démonstration au fond, ce deuxième motif ne peut fonder ni le rejet de la comptabilité, ni la reconstitution qui en découle."
-  },
-  {
-   "kind": "piecejointe",
-   "intro": "Prix catalogue, quantités vendues au prix catalogue et au forfait, total encaissé par période et par menu, liste de tous les prix négociés, et rapprochement des suppressions avec le fichier des tickets :",
-   "fichiers": [
-    {
-     "fichier": "pieces-reponse-1/R1-menus-prix-personnalises.xlsx",
-     "label": "Menus à prix personnalisé : 594 menus au forfait sur 10 098, par période de carte et par menu (XLSX, 8 onglets)"
-    }
-   ]
+   "texte": "Le service écrit qu’il « soit possible que la société puisse proposer des menus à prix personnalisé » et ne conteste aucun des chiffres produits : 9 504 menus vendus au prix catalogue, 594 facturés au forfait pour 21 433 €, la totalité encaissée. Le motif B ne repose donc plus que sur un texte relatif à l’archivage, qui ne concerne ni les prix ni le contribuable, et sur un identifiant qui existe et permet le rapprochement. Faute de démonstration au fond, ce deuxième motif ne peut fonder ni le rejet de la comptabilité, ni la reconstitution qui en découle."
   }
  ]
 }
