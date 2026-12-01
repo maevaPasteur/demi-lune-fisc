@@ -237,7 +237,7 @@ export const points: Point[] = [
     refCourrier: C19 + ' - Abattements', titre: 'Les abattements et pertes forfaitaires',
     positionService: '',
     reponseCourte:
-      'Ramené en litres, le forfait de 15 % (1 593 L) couvre et dépasse la consommation sans vente que nous documentons (1 134,6 L brut, 674,0 L net hors sur-versement déjà facturé), de sorte que ce point ne réduit pas le redressement ; ce qui tombe, c’est l’emploi que le service fait de ce forfait unique, opposé six fois dans huit pages, et ses comparaisons « 13 fois / 3 fois », qui mêlent 26 216,19 € de cuisine extrapolée par exercice à des chiffres de boissons.',
+      'Nous ne contestons pas le niveau du forfait de 15 % fixé par le service et ne demandons pas qu’il soit relevé ; ce forfait unique, appliqué une fois, ne peut être opposé qu’une fois à l’ensemble des postes qu’il couvre. Les chiffres de juillet 2026 (planchers, 1 505 L, 28,7 %, 8 010 €, 39 319 €) sont retirés, et aucune consommation du personnel n’est décomptée.',
     statut: 'partiel',
   },
   {
