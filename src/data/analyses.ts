@@ -967,6 +967,11 @@ const boissonsV2: Analyse = {
         'La colonne « alcool consommé » ne compte que les alcools forts/vins du cocktail (total **789,5 L** sur 3 ans). Les cocktails sans alcool (Mambo, Luna) affichent 0. Pour le Panaché, le Monaco et le Picon-bière, la bière figure dans la recette mais est comptée une seule fois, dans la ligne « bière pression (fût) », pour éviter tout double comptage. C’est pourquoi la cascade de synthèse affiche un poste « cocktails » de **998 L** (789,5 L d’alcools + ~208 L de bière des cocktails) : la différence est la bière, déjà rattachée au fût. Les mixers (jus, limonade, sirop) relèvent du bilan des softs.',
     },
     {
+      kind: 'note',
+      texte:
+        '**Apéritifs au crémant.** Les parts de crémant de La Vouivre (8 cl), du Kittykir (9 cl) et de l’Apéritif du Père Grégoire (1 cl) sont des estimations du modèle, non des recettes établies (point 3.4.2). Le Kir Princier figure ici avec du crémant ; le service le compte au champagne, et le point 3.4 l’exclut du crémant.',
+    },
+    {
       kind: 'piecejointe',
       intro: 'Télécharger ce tableau :',
       fichiers: [{ fichier: 'pieces-defense/Boissons-2-cocktails.xlsx', label: 'Cocktails - composition (XLSX)' }],
@@ -1113,7 +1118,12 @@ const boissonsV2: Analyse = {
     {
       kind: 'note',
       texte:
-        'Ce résiduel n’est plus un « trou » : les pertes identifiables ont été **sorties en postes chiffrés** (sur-versement, dégustation, crémant jeté, freinte de la bière). Ce qu’il reste est la perte **strictement irréductible** d’un bar : **casse**, **évaporation** et **oxydation** des bouteilles ouvertes peu écoulées, **fonds de verre**. Ces pertes sont consommées ou détruites, jamais encaissées.',
+        '**Crémant.** Les lignes « Cremant jete en fin de journee (eventé) » (260 L) et « Cremant sur-versé (free-pour +23,6 %) » (87 L) reproduisent le décompte du mémoire du 10 juillet 2026, qui cumulait un sur-versement de 23,6 % et un fond de bouteille sans report. Ce cumul est abandonné (point 3.4) : le crémant est réputé versé à la dose du service, sans sur-versement, et son fond de bouteille est estimé, par convention, à 20,1 L sur les trois exercices (conservation de trois jours au plus). Le reste de l’écart du crémant n’a pas de cause établie : il n’est revendiqué ni comme une perte ni comme une vente.',
+    },
+    {
+      kind: 'note',
+      texte:
+        'Ce résiduel n’est plus un « trou » : les pertes identifiables ont été **sorties en postes chiffrés** (sur-versement, dégustation, freinte de la bière ; pour le crémant, voir la note précédente). Ce qu’il reste est la perte **strictement irréductible** d’un bar : **casse**, **évaporation** et **oxydation** des bouteilles ouvertes peu écoulées, **fonds de verre**. Ces pertes sont consommées ou détruites, jamais encaissées.',
     },
     {
       kind: 'chapitre',
