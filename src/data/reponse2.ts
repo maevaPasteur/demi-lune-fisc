@@ -213,7 +213,7 @@ export const points: Point[] = [
     refCourrier: C19 + ' - Alcool des menus', titre: 'L’alcool cuit dans les plats des menus',
     positionService: '',
     reponseCourte:
-      'Après déduction de ce que le service retranche déjà, l’alcool cuit dans les plats des menus se ramène à 20,25 L de desserts de menu que ses annexes 7 ne déduisent pas (Bailey’s 14,08 L, liqueur de poire 4,07 L, marc 2,10 L), soit environ 2 701 € de CA liquides TTC comptés à tort comme des verres vendus au comptoir ; deux des trois volumes « disponibles » qu’il oppose sont démentis par sa propre annexe n° 6, et la valorisation au prix du verre, objet du point 6, n’est pas discutée dans sa réponse.',
+      'Aucune demande. Le service écarte déjà de sa reconstitution, au titre des plats et des desserts, carte et menus confondus, 1 019,25 L tels qu’il les imprime (973,95 L pour les six volumes qu’il invoque aux pages 65 à 69 de sa réponse, 21,10 L pour les coupes glacées de son tableau (C), 24,20 L d’absinthe qu’il affecte à la confection de desserts) ; nous les prenons tels qu’il les impute, sans en affirmer l’exactitude matérielle, et retirons la demande de la réponse du 10 juillet 2026 au titre des menus (228,31 L), établie sur un tableau de calcul et non sur les cartes.',
     statut: 'partiel',
   },
   {
