@@ -189,7 +189,7 @@ export const points: Point[] = [
     refCourrier: C19 + ' - Perte de crémant', titre: 'La perte de crémant',
     positionService: '',
     reponseCourte:
-      'Aux seules doses, libellés et volumes du service (p. 62 et 84), le décompte bouteille par bouteille de 643 journées de caisse montre que 248,1 L de fond de bouteille, sans aucun sur-versement, expliquent 84,6 % de l’écart de 293,1 L imputé à des recettes occultes (reste 45,0 L), soit une réduction d’au moins 7 819 € HT de chiffre d’affaires liquides reconstitué, sous la seule hypothèse, non mesurée de part et d’autre, que la bouteille entamée n’est pas reportée au lendemain.',
+      'Le fond de bouteille du crémant est une perte couverte par le forfait de 15 % : aucune modification n’est demandée à son titre. Les arguments chiffrés du service (« Consommation > Disponible », 45,18 %) ne portent que sur le cumul du 10 juillet 2026, abandonné. Le bilan matière retient un fond de 20,1 L (conservation de trois jours au plus) ; l’écart restant n’a pas de cause établie. Seule correction demandée : la facture n° 507607, portée pour 18 bouteilles au lieu de 6 (− 9 L en 2023-2024, environ 567 € HT de chiffre d’affaires liquides).',
     statut: 'partiel',
   },
   {
