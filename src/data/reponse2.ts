@@ -197,7 +197,7 @@ export const points: Point[] = [
     refCourrier: C19 + ' - Dégustation', titre: 'La dégustation offerte',
     positionService: '',
     reponseCourte:
-      'Les motifs du service (globalisation sur 3 ans, 198 L au BIB, 500 L en bouteilles, « toutes les notes ») tombent ou ne portent que sur un périmètre que nous retirons nous-mêmes, et la pratique de dégustation est attestée par la gérante (attestation n° 147) : 103,38 L sont demandés, verre de Saint Joseph intégré (dont 81,96 L au verre, la larme étant versée dans le verre du client, servi ensuite en entier à 15 cl, et 21,42 L au pichet) ; la caisse ne trace en propre que 2,15 L de vin nommé à 0 €.',
+      'Dans la méthode du service, la larme de dégustation est un vin offert, que la tranche « offerts » du forfait de 15 % couvre : la société n’y demande rien. Au bilan matière, la dégustation est un poste calculé de 86,22 L : 4 851 couples note × vin nommé lus dans les ventes de caisse, une seule larme étant comptée pour les additions partagées d’une même table, à raison d’une larme de l’ordre de 2 cl déclarée par la gérante dans une pièce non datée ni signée dans sa version actuelle, bornés vin par vin et exercice par exercice par l’écart de stock calculé sur les achats facturés. La caisse établit les ventes, non la larme.',
     statut: 'partiel',
   },
   {
