@@ -229,7 +229,7 @@ export const points: Point[] = [
     refCourrier: C19 + ' - Ventes sans achat', titre: 'Les « ventes sans achat »',
     positionService: '',
     reponseCourte:
-      'Le point 10 ne porte aucun euro (le service l\'écrit p. 74) et ses deux exemples sont contredits par les propres annexes du service (Bordeaux : 11 achetées, 10 disponibles pour 9 vendues ; Nuits blanc : 42 disponibles pour 7 vendues), tandis que les 12 950 cl de « Beaune blanc » sont 150 cl de Beaune blanc plus 256 pichets de rosé maison (12 800 cl) portés par un code de caisse réaffecté le 05/05/2023, et les tableaux de la page 75 impriment sous l\'exercice 1 les volumes de 2024-2025 et répètent 2023-2024 sous l\'exercice 3 ; reste une bouteille de Bordeaux (75 cl, 30 € HT au plus) sortie sans vente, que nous assumons.',
+      'Pour les vins, le point 10 ne porte aucun euro (le service l’écrit p. 74). Les 12 950 cl de « Beaune blanc » additionnent, sous un code de caisse réaffecté le 05/05/2023, 3 pichets de blanc et 256 pichets de rosé maison acheté en BIB, que le service a tous comptés comme des pichets de blanc ; les tableaux de la page 75 impriment sous l’exercice 1 les volumes de 2024-2025 et répètent 2023-2024 sous l’exercice 3 ; le Bordeaux et le Nuits blanc ont leurs achats dans les annexes du service. Restent, et la société les expose : 9 pichets de blanc vendus pour une bouteille achetée sous le même code, dont 3 en avril 2023 sans achat ni stock identifié, et deux bouteilles de Bordeaux sorties sans vente enregistrée.',
     statut: 'partiel',
   },
   {
