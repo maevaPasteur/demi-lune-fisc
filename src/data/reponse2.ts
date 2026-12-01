@@ -173,7 +173,7 @@ export const points: Point[] = [
     refCourrier: C19 + ' - Sur-versement', titre: 'Le sur-versement au verre',
     positionService: '',
     reponseCourte:
-      'Le taux moyen de 17,60 % que le service applique au pichet et à la bouteille fabrique des contenants (58,80 cl, 88,20 cl, « pichet de 25 cl ») absents de notre mémoire, où le pichet est déjà à 0 % ; ramenée à la valeur centrale des mesures publiées (verre 18,28 cl, cocktails +41,7 %, spiritueux +0,7 % au lieu de +20 %) et bornée par le stock (27,1 % de ce qu\'il autoriserait), la demande unique est de 460,6 L sur trois exercices, soit 1 633 verres de 15 cl comptés en trop, 3 643 € de CA liquides et 12 199 € de CA total reconstitué en trop sur le seul exercice 2022-2023 (10 973 € / 37 500 € sur trois exercices), face à un service qui n\'oppose aucune mesure.',
+      'Le service divise le volume de vin par la dose de la carte comme si chaque verre servi contenait exactement 15 cl ; pour les vins nommés servis à partir de la bouteille, la gérante déclare (pièce n° 147, non datée ni signée dans sa version actuelle) que le client reçoit « la totalité » de ses 15 cl. La société retient pour ce seul verre la seule mesure publiée (18,28 cl, une estimation) et rien sur les autres régimes. Elle demande que la dose soit corrigée dans la méthode du service elle-même, sur ses annexes et à ses prix, hors du volume de la dégustation et dans la limite du stock : 399,4 verres et 141,4 pichets et bouteilles, 7 204 € de CA liquides (1 776 € sur 2022-2023) et 24 669 € de CA total reconstitué dans la méthode, au lieu des 720,5 L du mémoire du 10 juillet 2026, face à un service qui n’oppose aucune mesure.',
     statut: 'partiel',
   },
   {
