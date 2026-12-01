@@ -181,7 +181,7 @@ export const points: Point[] = [
     refCourrier: C19 + ' - Perte de bière', titre: 'La perte de bière (mousse et tirage)',
     positionService: '',
     reponseCourte:
-      'Le service retranche déjà 15 % du volume de fût disponible (326,4 L sur trois exercices, lus sur ses annexes 6 et 7) et notre freinte technique défendable (10 % de la bière sortie du fût, 121,3 L) reste en deçà sur chacun des trois exercices : aucun dégrèvement n\'est demandé au titre de la seule freinte, mais le motif du refus tombe (le cumul des deux taux fait 27,75 % et non 30 %, et aucun des deux n\'est une freinte) et l\'assiette de 1 213,3 L est fixée pour le bilan matière.',
+      'Le service oppose un taux de 30 % ; ses deux abattements se composent à 27,75 %. À ses propres doses, sa reconstitution de 2022-2023 valorise plus de bière (976,15 L) que les fûts n\'en contenaient (888,00 L), ses blocs Picon et limonade revendant la totalité du premier abattement. Pour ce seul exercice, la société demande de ramener la bière valorisée aux quantités nettes du service, et à titre subsidiaire au volume des fûts : 2 962,06 € et 913,45 € de chiffre d\'affaires liquides TTC avant forfaits, plus bas des montants calculés aux doses de Picon avancées au dossier. Elle ne demande rien au titre de la freinte, estimée à 121,3 L.',
     statut: 'partiel',
   },
   {
