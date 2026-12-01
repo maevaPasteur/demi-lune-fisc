@@ -10,7 +10,7 @@
     ]
   },
   "entete": {
-    "reponseCourte": "L’opération du service, 3,85 × (1 - 0,15) = 3,2725, est exacte et concédée (la reconstitution reste 42 207 € sous ce repère sur trois ans), mais elle suppose 85 % des achats d’alcool revendus là où le bilan matière des 10 622 L en établit 60,77 % (6 455 L) : la même opération donne alors 2,383251, le niveau même des coefficients déclarés (2,30 / 2,39 / 2,31), de sorte que le repère ne mesure pas la modération de la reconstitution mais reconduit le taux de perte de 15 % qui en est déjà un paramètre.",
+    "reponseCourte": "L’opération du service, 3,85 × (1 - 0,15) = 3,2725, est exacte et concédée (la reconstitution reste 42 207 € sous ce repère sur trois ans), mais elle suppose 85 % des achats d’alcool revendus là où le bilan matière publié le 10 juillet 2026 en retenait 60,77 % (6 455 L) : la même opération donne alors 2,383251, le niveau même des coefficients déclarés (2,30 / 2,39 / 2,31), de sorte que le repère ne mesure pas la modération de la reconstitution mais reconduit le taux de perte de 15 % qui en est déjà un paramètre.",
     "statut": "partiel"
   },
   "sections": [
@@ -1219,80 +1219,25 @@
     {
       "kind": "liste",
       "items": [
-        "Le service ne discute aucun des neuf postes du tableau p. 57 ni aucun coefficient produit par produit : il conteste un total et son mode d’établissement. Le bilan matière ci-dessous répond au mode d’établissement : chaque litre acheté est vendu, en stock, consommé sans vente ou perdu, et le résidu est le solde de l’égalité, pas un taux posé.",
-        "Les 36 % étaient le chiffrage du mémoire du 10/07/2026. Six corrections ont depuis été portées contre nous-mêmes (crémant borné par le stock, sur-versement séparé par assiette, alcool de cuisine plafonné aux factures, freinte ramenée à la bière réellement sortie du fût, retrait de la contenance des articles mixtes comptée deux fois, déduction des boissons portées à 0,00 € en caisse, déjà comptées dans les ventes). Résultat : revendu 6 455 L au lieu de 6 567 L ; non revendu **4 167 L (39,2 %)**, dont stock final 213 L ; perte pure **2 079 L (19,6 %)** au lieu de 1 543 L (14,5 %). Le coefficient sur l’alcool revendu passe de 3,85 à ≈ 3,92."
+        "Le service conteste un total et son mode d’établissement. Le bilan matière, refait sur les achats d’alcool (11 513 L : lignes d’alcool des 199 factures du fournisseur, lues ligne à ligne, et achats d’Intermarché retenus par le service) et sur les stocks du service, est exposé au point 3.1.3 (tableau 104) : 6 463 L (56,1 %) sont retrouvés en caisse à la dose de la carte ; 998 L sont retranchés par le service lui-même pour la cuisine et les desserts ; 129 L de vin sont servis au-delà de la dose dans des verres vendus ; 241 L sortent sans vente au titre de postes documentés ; 3 650 L (31,7 %) restent un écart dont la cause n’est pas établie. La société rectifie le chiffrage de sa réponse du 10 juillet 2026 (36 % d’alcool « jamais revendu », 1 543 L de « perte pure ») : elle ne qualifie plus l’écart de perte et ne range plus l’alcool employé en cuisine parmi l’alcool jamais revendu."
       ],
-      "titre": "Ce que le service conteste, et ce qu’il ne conteste pas"
+      "titre": "Temps 2 : le bilan matière de l’alcool, poste par poste"
     },
     {
-      "kind": "barreComposition",
-      "titre": "Temps 2 : le bilan matière des 10 622 L d’alcool achetés sur les trois exercices",
-      "sousTitre": "Chaque litre a une destination ; la perte pure est le solde. Pièce R2-coefficient-revente.xlsx, onglet « Cascade », lignes 4 à 15 ; R1-cascade-bilan-matiere.xlsx, onglet « 1. Cascade ».",
-      "unite": "L",
-      "total": 10622,
-      "legende": true,
-      "segments": [
+      "kind": "images",
+      "titre": "Figure 37. Le bilan matière de l’alcool sur les trois exercices : achats et stock d’ouverture, emplois identifiés et écart non expliqué (annexe n° 185).",
+      "images": [
         {
-          "label": "Vendu au verre (détail des tickets, annexes C, hors articles mixtes)",
-          "valeur": 5457,
-          "categorie": "mesure"
-        },
-        {
-          "label": "Vendu en cocktails (cocktails caisse × recette carte)",
-          "valeur": 998,
-          "categorie": "calcul"
-        },
-        {
-          "label": "Cuisine et alcool des menus (plats et menus vendus × dose, plafonnés aux achats)",
-          "valeur": 741,
-          "categorie": "calcul"
-        },
-        {
-          "label": "Crémant non vendu (bilan jour par jour, borné par le stock)",
-          "valeur": 272,
-          "categorie": "calcul"
-        },
-        {
-          "label": "Sur-versement au verre (taux publiés sur le seul volume versé à la main)",
-          "valeur": 483,
-          "categorie": "estime"
-        },
-        {
-          "label": "Dégustation offerte (5 169 dégustations de 2 cl relevées note par note, vins nommés en bouteille servis au verre ou au pichet)",
-          "valeur": 103,
-          "categorie": "calcul"
-        },
-        {
-          "label": "Freinte technique de la bière (10 % du fût réellement sorti)",
-          "valeur": 120,
-          "categorie": "estime"
-        },
-        {
-          "label": "Consommation du chef (macvin 99,3 L, Picon 43,7 L)",
-          "valeur": 143,
-          "categorie": "estime"
-        },
-        {
-          "label": "Boissons servies sans recette, hors dégustation et personnel, non saisies (nettes des 26,75 L portés à 0,00 €, sorties sans recette déjà comptées dans les ventes)",
-          "valeur": 13,
-          "categorie": "estime"
-        },
-        {
-          "label": "Stock final (inventaire de clôture)",
-          "valeur": 213,
-          "categorie": "mesure"
-        },
-        {
-          "label": "Perte pure : casse, évaporation, fonds de verre, rinçage (résidu, aucun taux posé)",
-          "valeur": 2079,
-          "categorie": "residuel"
+          "fichier": "pieces-lot-3.1/figures/figure-37.png",
+          "alt": "Barre empilée : ressources de 11 801 L, emplois identifiés poste par poste et écart non expliqué de 3 650 L",
+          "legende": "Annexe n° 185, onglet « Synthese »."
         }
       ]
     },
     {
       "kind": "tableau",
-      "titre": "De ce bilan à la part revendue (pièce R2, onglet « Cascade », lignes 4, 5, 15, 17 et 18)",
-      "minWidth": 760,
+      "titre": "Tableau 98. Du bilan matière à la part de l’alcool retrouvée en caisse (annexe n° 185)",
+      "minWidth": 900,
       "colonnes": [
         {
           "label": "Étape"
@@ -1303,9 +1248,6 @@
         {
           "label": "Résultat",
           "align": "right"
-        },
-        {
-          "label": "Pièce : onglet / cellule"
         }
       ],
       "lignes": [
@@ -1314,101 +1256,73 @@
             "v": "Vendu au verre"
           },
           {
-            "v": "mesure, annexes C1 à C3"
+            "v": "articles de caisse × contenance de la carte"
           },
           {
             "v": "5 457 L",
             "align": "right"
-          },
-          {
-            "v": "Cascade B4"
           }
         ],
         [
           {
-            "v": "Vendu en cocktails"
+            "v": "Vendu en cocktails et articles mixtes"
           },
           {
-            "v": "cocktails caisse × recette carte"
+            "v": "articles de caisse × recette"
           },
           {
-            "v": "998 L",
+            "v": "1 006 L",
             "align": "right"
-          },
-          {
-            "v": "Cascade B5"
           }
         ],
         [
           {
-            "v": "Alcool réellement revendu"
+            "v": "Alcool retrouvé en caisse à la dose"
           },
           {
-            "v": "5 457 + 998"
+            "v": "5 457 + 1 006"
           },
           {
-            "v": "6 455 L",
+            "v": "6 463 L",
             "align": "right"
-          },
-          {
-            "v": "Cascade B17"
           }
         ],
         [
           {
-            "v": "Total acheté (contrôle : somme des 11 postes)"
+            "v": "Achats d’alcool"
           },
           {
-            "v": "factures"
+            "v": "factures lues ligne à ligne ; Intermarché"
           },
           {
-            "v": "10 622 L",
+            "v": "11 513 L",
             "align": "right"
-          },
-          {
-            "v": "Cascade B15"
           }
         ],
         [
           {
-            "v": "PART REVENDUE"
+            "v": "Part retrouvée en caisse à la dose",
+            "fw": 700
           },
           {
-            "v": "6 455 / 10 622"
+            "v": "6 463 / 11 513",
+            "fw": 700
           },
           {
-            "v": "60,77 %",
+            "v": "56,1 %",
             "align": "right",
-            "badge": "ok"
-          },
-          {
-            "v": "Cascade B18"
-          }
-        ],
-        [
-          {
-            "v": "Non revendu (dont stock final 213 L)"
-          },
-          {
-            "v": "10 622 - 6 455"
-          },
-          {
-            "v": "4 167 L = 39,2 %",
-            "align": "right"
-          },
-          {
-            "v": "= B15 - B17"
+            "fw": 700
           }
         ]
       ]
     },
     {
       "kind": "tableau",
-      "titre": "Nature des 10 622 L : ce qui est lu, calculé, estimé, et le solde (R1-cascade-bilan-matiere.xlsx, onglet « 2. Nature des postes »)",
-      "minWidth": 760,
+      "titre": "Tableau 97. Nature des termes du bilan matière de l’alcool (annexe n° 185)",
+      "minWidth": 900,
       "colonnes": [
         {
-          "label": "Nature du chiffre"
+          "label": "Terme"
         },
         {
           "label": "Litres",
@@ -1419,88 +1333,140 @@
           "align": "right"
         },
         {
-          "label": "Définition"
+          "label": "Nature"
         }
       ],
       "lignes": [
         [
           {
-            "v": "Mesuré"
+            "v": "Achats d’alcool"
           },
           {
-            "v": "5 670 L",
+            "v": "11 513 L",
             "align": "right"
           },
           {
-            "v": "53,4 %",
+            "v": "100 %",
             "align": "right"
           },
           {
-            "v": "lu dans le détail des tickets ou l’inventaire (vendu au verre 5 457, stock 213)"
+            "v": "lignes des 199 factures lues ligne à ligne ; achats d’Intermarché retenus par le service"
           }
         ],
         [
           {
-            "v": "Calculé"
+            "v": "Stock d’ouverture"
           },
           {
-            "v": "2 114 L",
+            "v": "288 L",
             "align": "right"
           },
           {
-            "v": "19,9 %",
+            "v": "2,5 %",
             "align": "right"
           },
           {
-            "v": "nombre lu × dose (cocktails 998, cuisine et menus 741, crémant 272, dégustation 103 : couples note × vin nommé relevés dans les tickets, dose de 2 cl attestée)"
+            "v": "quantités du service × contenance du libellé"
           }
         ],
         [
           {
-            "v": "Estimé"
+            "v": "Vendu au verre, en cocktails et en articles mixtes"
           },
           {
-            "v": "759 L",
+            "v": "6 463 L",
             "align": "right"
           },
           {
-            "v": "7,1 %",
+            "v": "56,1 %",
             "align": "right"
           },
           {
-            "v": "taux publié appliqué à une base de caisse (483 + 120 + 143 + 13)"
+            "v": "calculé sur les articles de caisse aux contenances et recettes de la carte"
           }
         ],
         [
           {
-            "v": "Résidu"
+            "v": "Cuisine et desserts"
           },
           {
-            "v": "2 079 L",
+            "v": "998 L",
             "align": "right"
           },
           {
-            "v": "19,6 %",
+            "v": "8,7 %",
             "align": "right"
           },
           {
-            "v": "solde de l’égalité : aucun taux, aucune hypothèse"
+            "v": "volumes retranchés ou affectés par le service"
           }
         ],
         [
           {
-            "v": "Part reposant sur la caisse (mesuré + calculé)"
+            "v": "Dégustation offerte"
           },
           {
-            "v": "7 784 L",
+            "v": "86 L",
             "align": "right"
           },
           {
-            "v": "73,3 %",
+            "v": "0,7 %",
             "align": "right"
           },
           {
-            "v": ""
+            "v": "calculé, dose déclarée, borné par le stock"
+          }
+        ],
+        [
+          {
+            "v": "Sur-versement, freinte, fond de crémant, boissons servies sans recette non saisies"
+          },
+          {
+            "v": "283 L",
+            "align": "right"
+          },
+          {
+            "v": "2,5 %",
+            "align": "right"
+          },
+          {
+            "v": "estimé"
+          }
+        ],
+        [
+          {
+            "v": "Stock de clôture"
+          },
+          {
+            "v": "320 L",
+            "align": "right"
+          },
+          {
+            "v": "2,8 %",
+            "align": "right"
+          },
+          {
+            "v": "quantités du service × contenance du libellé"
+          }
+        ],
+        [
+          {
+            "v": "Écart non expliqué",
+            "fw": 700
+          },
+          {
+            "v": "3 650 L",
+            "align": "right",
+            "fw": 700
+          },
+          {
+            "v": "31,7 %",
+            "align": "right",
+            "fw": 700
+          },
+          {
+            "v": "solde, aucune cause attribuée",
+            "fw": 700
           }
         ]
       ]
@@ -1508,11 +1474,9 @@
     {
       "kind": "liste",
       "items": [
-        "**L’expérience ne change pas la physique des postes** (argument répété p. 92 : « professionnels grandement expérimentés »). 741 L partent en cuisine et dans les menus : ce n’est pas une perte mais un emploi lu sur la carte (fondues, sauces, babas, flambage), plafonné aux factures. 213 L sont en stock à la clôture (inventaire). 103 L de dégustation sont comptés note par note. 483 L de sur-versement résultent de taux publiés (Kerr 2008, Wansink 2005) appliqués au seul volume versé à la main.",
-        "**Le service retient lui-même 15 % de pertes, offerts et consommation du personnel**, soit 1 593,3 L sur 10 622 L. Nos postes itemisés hors cuisine, menus et stock (sur-versement 483 + crémant 272 + dégustation 103 + freinte 120 + chef 143 + boissons servies sans recette, hors dégustation et personnel, non saisies 13 = 1 134 L) en représentent **71,2 %** : les postes nommés sont en dessous de son propre forfait. Ce qui le dépasse n’est pas un taux choisi : c’est le résidu (2 079 L), la cuisine (741 L) et le stock (213 L), que le forfait n’a jamais eu vocation à couvrir.",
-        "**« Arbitraire » est une qualification, pas une démonstration.** Le service dispose du détail poste par poste depuis le 10/07/2026 et n’y oppose aucune mesure contraire (relevé de casse, inventaire, comptage). Son 15 %, en revanche, est « prédéterminé » au sens de BOI-CF-IOR-10-20 § 200 : les reconstitutions doivent partir « des conditions concrètes de fonctionnement de l’entreprise », les pourcentages prédéterminés ne pouvant que « conforter les résultats obtenus par d’autres méthodes ».",
-        "**Charge de la preuve.** Hors imposition établie conformément à l’avis d’une commission, l’administration supporte la charge de la preuve du bien-fondé de la rectification (LPF, art. L. 192, al. 1 et 3 ; BOI-CTX-DG-20-20-10, § 160-170). En l’absence de saisine de la commission, la charge de prouver l’absence d’exagération de l’imposition incombe à l’administration, qui doit l’établir sur pièces (CAA Paris, 5e ch., 4 octobre 2024, n° 23PA02153, pts 6-7).",
-        "**Jurisprudence sur la précision exigée.** Le Conseil d’État censure une cour qui avait validé un ratio « calculé en pourcentage du nombre de ventes […] appliqué à la variation des stocks de l’entreprise sans tenir compte des volumes respectifs d’un verre et d’une bouteille ni de la nature des boissons vendues » : qualification juridique inexacte, cassation (CE, 3e ch., 5 octobre 2016, n° 389822, pt 3). Un taux unique de 15 % appliqué à toutes les boissons est exactement ce défaut de précision. Et « en l’absence de données fiables permettant de déterminer les conditions d’exploitation d’exercices vérifiés », l’administration comme le contribuable peuvent se référer à d’autres données pourvu que les conditions d’exploitation n’aient pas varié (CE, 9e-10e ch., 22 juillet 2020, n° 424052, pt 4) : la société est recevable à opposer une méthode assise sur ses propres données."
+        "**La nature des postes.** La cuisine (998 L) est retranchée par le service lui-même ; la société la prend telle qu’il l’impute (points 3.6 et 3.7). Les postes qu’elle documente sont exposés aux points 3.2 à 3.5 et 3.10. Le reste, 3 650 L, est un écart dont la cause n’est pas établie (point 3.1.3).",
+        "**Le forfait.** La société ne conteste pas le niveau du forfait de 15 % et ne demande pas qu’il soit relevé ; les sorties sans vente qu’elle expose relèvent de cette enveloppe, qui les couvre une fois (point 3.10.2). Cette position est prise sans préjudice des moyens qu’elle dirige contre le rejet de la comptabilité (partie 2) et contre les paramètres et la portée de la méthode (points 3.1 à 3.4 et 3.11).",
+        "**Charge de la preuve.** La société a demandé la saisine de la commission départementale des impôts directs et des taxes sur le chiffre d’affaires (lettres des 28 septembre et 1er octobre 2026) : « quel que soit l’avis rendu par la commission départementale ou nationale [...] ou par le comité consultatif [...] l’administration supporte la charge de la preuve » (BOI-CTX-DG-20-20-10, § 100), sauf si la comptabilité comporte de graves irrégularités et que l’imposition est établie conformément à l’avis de la commission (LPF, art. L. 192 ; même BOFiP, § 110) ; si, malgré sa demande, la commission n’était pas saisie, cette charge resterait à l’administration (même BOFiP, § 190 et 200) ; et « La charge de la preuve des graves irrégularités invoquées par l’administration incombe, en tout état de cause, à cette dernière lorsque le litige ou la rectification est soumis au juge » (même BOFiP, § 110)."
       ],
       "titre": "Réponse aux trois objections"
     },
@@ -1520,12 +1484,8 @@
       "kind": "documents",
       "fichiers": [
         {
-          "fichier": "pieces-reponse-2/R2-coefficient-revente.xlsx",
-          "label": "R2-coefficient-revente.xlsx : onglet « Cascade » (11 postes, total de contrôle 10 622 L, part revendue 60,77 % par formule)"
-        },
-        {
-          "fichier": "pieces-reponse-1/R1-cascade-bilan-matiere.xlsx",
-          "label": "R1-cascade-bilan-matiere.xlsx : cascade, nature des postes, doubles comptages retirés, forfait de 15 % vs itemisation"
+          "fichier": "pieces-lot-3.1/185-bilan-matiere-alcool-11513-L-ecart-non-explique.xlsx",
+          "label": "Annexe n° 185 : lignes d’alcool des 199 factures, lues ligne à ligne et tracées chacune à sa facture, avec sa mention ; reprises écrites sur les factures ; bilan matière de l’alcool poste par poste, écart non expliqué, sensibilité aux conventions, passage du tableau publié le 10 juillet 2026, à formules (XLSX)"
         }
       ]
     },
@@ -1771,10 +1731,10 @@
         ],
         [
           {
-            "v": "Bilan matière : 6 455 L sur 10 622 L"
+            "v": "Bilan matière publié le 10 juillet 2026 : 6 455 L sur 10 622 L"
           },
           {
-            "v": "60,77 % (mesurés)",
+            "v": "60,77 % (publiés)",
             "align": "right"
           },
           {
@@ -1938,7 +1898,7 @@
       "items": [
         "**Concédé, jusqu’au bout du chiffre :** pris tel que le service le pose, le test n’est pas globalement pris en défaut. Rapporté aux 547 669 € de matières des trois exercices, 3,2725 appelle 1 792 247 € de chiffre d’affaires ; la reconstitution s’arrête à 1 750 040 €, soit **42 207 € en dessous** (2,4 %). Pièce R2, onglet « Confrontation », colonne F.",
         "**Mais sur 2022-2023, le propre repère du service le prend en défaut :** 175 437 × 3,2725 = 574 118 €, contre 597 265 € reconstitués, soit **23 147 € de trop** (3,9 %), acquis par le seul raisonnement du courrier, sans discuter un volume.",
-        "**Refait avec la part mesurée, le test change de sens :** au repère de 2,383251, le chiffre d’affaires déclaré est à **27 019 €** du repère (2,1 % en dessous) et le reconstitué le dépasse de **444 807 €** (34,1 %), soit 94,3 % du rehaussement de 471 826 €."
+        "**Refait avec la part publiée le 10 juillet 2026, le test change de sens :** au repère de 2,383251, le chiffre d’affaires déclaré est à **27 019 €** du repère (2,1 % en dessous) et le reconstitué le dépasse de **444 807 €** (34,1 %), soit 94,3 % du rehaussement de 471 826 €."
       ],
       "titre": "Temps 4 : le même test, aux deux repères"
     },
@@ -2148,7 +2108,7 @@
     {
       "kind": "liste",
       "items": [
-        "**Un coefficient triennal contre trois coefficients annuels.** Le 3,85 est « globalisé sur 3 exercices » (p. 59 et 93), et ne peut l’être autrement : le bilan matière n’existe qu’en cumul, faute d’inventaires intermédiaires. Réparti au prorata des factures d’alcool, le coefficient sur achat revendu donnerait 3,82 / 4,03 / 3,91 (pièce R2, onglet « Annuel », G5:G7) : une répartition, pas une mesure ; aucun coefficient annuel mesuré n’est opposé.",
+        "**Un coefficient triennal contre trois coefficients annuels.** Le 3,85 est « globalisé sur 3 exercices » (p. 59 et 93), et ne peut l’être autrement : le bilan matière n’est établi qu’en cumul (point 3.1.3). Réparti au prorata des factures d’alcool, le coefficient sur achat revendu donnerait 3,82 / 4,03 / 3,91 (pièce R2, onglet « Annuel », G5:G7) : une répartition, pas une mesure ; aucun coefficient annuel mesuré n’est opposé.",
         "**Deux périmètres mis face à face.** Le 3,85 et le 3,2725 portent sur l’alcool seul ; les 3,40 / 3,14 / 3,05 rapportent le CA total au coût de toutes les matières, boisson et nourriture. La confrontation suppose, sans le démontrer, que la nourriture supporte le même coefficient que l’alcool. La réserve vaut pour les deux repères et n’altère pas leur comparaison, puisque seule la part revendue les sépare.",
         "**Le test reconduit son propre paramètre.** Le repère varie de 3,2725 à 2,383251 selon le taux de perte retenu ; il ne peut donc valider ce taux. Sa seule conclusion robuste est celle de la ligne 2022-2023 : 23 147 € de trop au repère du service lui-même."
       ],

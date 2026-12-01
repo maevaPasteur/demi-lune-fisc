@@ -156,7 +156,7 @@ export const points: Point[] = [
     refCourrier: C19 + ' - Coefficient', titre: 'Le coefficient de revente jugé trop bas',
     positionService: '',
     reponseCourte:
-      'L’opération du service, 3,85 × (1 - 0,15) = 3,2725, est exacte et concédée (la reconstitution reste 42 207 € sous ce repère sur trois ans), mais elle suppose 85 % des achats d’alcool revendus là où le bilan matière des 10 622 L en établit 60,77 % (6 455 L) : la même opération donne alors 2,383251, le niveau même des coefficients déclarés (2,30 / 2,39 / 2,31), de sorte que le repère ne mesure pas la modération de la reconstitution mais reconduit le taux de perte de 15 % qui en est déjà un paramètre.',
+      'L’opération du service, 3,85 × (1 - 0,15) = 3,2725, est exacte et concédée (la reconstitution reste 42 207 € sous ce repère sur trois ans), mais elle suppose 85 % des achats d’alcool revendus là où le bilan matière publié le 10 juillet 2026 en retenait 60,77 % (6 455 L) : la même opération donne alors 2,383251, le niveau même des coefficients déclarés (2,30 / 2,39 / 2,31), de sorte que le repère ne mesure pas la modération de la reconstitution mais reconduit le taux de perte de 15 % qui en est déjà un paramètre.',
     statut: 'partiel',
   },
   // ----------------------------------------------------------- BLOC 3 --
