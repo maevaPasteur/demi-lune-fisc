@@ -205,7 +205,7 @@ export const points: Point[] = [
     refCourrier: C19 + ' - Alcool de cuisine', titre: 'L’alcool de cuisine',
     positionService: '',
     reponseCourte:
-      'Après plafonnement aux achats facturés et déduction, exercice par exercice, de ce que le service retranche déjà, 72,04 L d’alcool cuit dans les plats de la carte restent comptés comme des verres vendus (porto 52,90, vin jaune 12,90, Grand Marnier 5,96, Bailey’s 0,28), soit environ 5 029 € de CA liquides TTC et, après abattements et coefficient du service, environ 17 182 € de total reconstitué ; ravelin, macvin, Calvados et crème de cassis sont déjà couverts et nous ne demandons rien à leur titre.',
+      'Aucune demande. Le service retranche lui-même, au titre de la cuisine, les six volumes qu’il invoque aux pages 65 à 69 de sa réponse (973,95 L sur trois exercices) ; nous les prenons tels qu’il les impute, sans en affirmer l’exactitude matérielle, et retirons les demandes de la réponse du 10 juillet 2026. Nous ne proposons aucune autre dose que celles du courriel des dirigeants et abandonnons l’hypothèse de 2 cl formulée pour le Calvados.',
     statut: 'partiel',
   },
   {
