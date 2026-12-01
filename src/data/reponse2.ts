@@ -165,7 +165,7 @@ export const points: Point[] = [
     refCourrier: C19 + ' - Méthode', titre: 'La méthode de reconstitution',
     positionService: '',
     reponseCourte:
-      'La méthode du service enchaîne cinq paramètres dont deux seulement sont lus dans l\'exploitation (prix moyens, rapport liquides/solides) et trois sont posés de l\'extérieur (doses de carte figées, forfaits de 5 + 5 + 5 %, extrapolation de la cuisine) : il en résulte 354 921 € de cuisine jamais mesurée, soit 75,2 % du rehaussement de 471 826 €, et un facteur de 3,94 à 4,10 qui multiplie chaque euro de liquides sur-évalué ; la défense concède l\'arithmétique du repère de 3,2725 (− 42 207 € sur trois ans) mais pas sa valeur de preuve, le même calcul donnant 2,383251 avec la part revendue mesurée de 60,77 %.',
+      'La méthode du service répartit le volume d’alcool disponible entre les articles de la caisse, à la dose de la carte et au prix moyen de caisse, sous un forfait de 15 %, puis en tire la cuisine par le rapport liquides/solides : 354 921 € du rehaussement (75,2 %) suivent les liquides retenus. Le bilan matière de la société, refait sur 11 513 L d’achats d’alcool lus ligne à ligne sur les factures et sur les stocks du service, laisse un écart non expliqué de 3 650 L (31,7 % des achats), qu’elle ne qualifie ni de perte ni de vente ; ce bilan n’est pas un aveu de recettes. La société ne soutient pas que la méthode soit viciée dans son principe : elle demande la prise en compte des corrections chiffrées aux points 3.2 à 3.4 (environ 36 915 € de chiffre d’affaires total reconstitué, point 3.11) et conteste que le repère de 3,2725 confirme le montant.',
     statut: 'partiel',
   },
   {
