@@ -245,7 +245,7 @@ export const points: Point[] = [
     refCourrier: C19 + ' - Extrapolation', titre: 'L’extrapolation cuisine (coefficient liquide → solide)',
     positionService: '',
     reponseCourte:
-      'Le service ne mesure jamais la cuisine : il multiplie le CA liquides reconstitué par le rapport liquides/solides lu au bas de ses annexes D (2,94 / 3,02 / 3,10), mesuré sur la caisse qu\'il rejette par ailleurs ; appliqué à un CA liquides majoré de 32 à 48 %, ce rapport fabrique 354 921 € de cuisine extrapolée en plus des 959 561 € enregistrés plat par plat, soit 75,2 % du rehaussement de 471 826 €, sans un couvert ni un achat alimentaire de plus ; le levier 1 + rapport que le service qualifie de « double compte » est celui qu\'il applique lui-même p. 71-72 (8 917,07 € × 3,94 = 35 133,26 €), et le test de la p. 93 (3,2725) ne valide pas le partage liquides/cuisine.',
+      'Le service ne mesure pas la cuisine : il multiplie le CA liquides retenu par le rapport lu au bas de ses annexes D (2,94 / 3,02 / 3,10) ; les 354 921 € de cuisine extrapolée au-delà de la cuisine enregistrée (75,2 % du rehaussement de 471 826 €) en sont, par construction, le produit et suivent toute correction des liquides. Les réductions demandées aux points 3.2, 3.3 et 3.4 (10 847 € de liquides avant abattements) en retirent 27 695 € de cuisine extrapolée et 36 915 € de total, sans cumul avec ces points. La société ne demande pas la substitution de la cuisine enregistrée et ne reprend pas l’affirmation de juillet 2026 selon laquelle les volumes corrigés ramèneraient le total sous le chiffre d’affaires déclaré.',
     statut: 'partiel',
   },
   // ----------------------------------------------------------- BLOC 4 --
