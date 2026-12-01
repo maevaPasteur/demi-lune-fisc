@@ -738,7 +738,7 @@ const consoPeriodeSection: Section = {
 // --- Données des graphiques (mêmes chiffres que les tableaux, rien de saisi) ---
 // Catégorie d'un poste de la cascade : transparence mesuré / calculé / estimé.
 const cascadeCat = (poste: string): 'mesure' | 'calcul' | 'estime' => {
-  if (/chef|offert|sans recette|sur-versement|dégustation|degustation|crémant|cremant|freinte/i.test(poste)) return 'estime'
+  if (/chef|personnel|offert|sans recette|sur-versement|dégustation|degustation|crémant|cremant|freinte/i.test(poste)) return 'estime'
   if (/cuisine|menus/i.test(poste)) return 'calcul'
   return 'mesure' // vendu au verre, cocktails, stock final (inventaire)
 }
@@ -769,14 +769,14 @@ const boissonsV2: Analyse = {
   eyebrow: 'Réfutation chiffrée',
   titre: 'Les « boissons disparues », ligne par ligne',
   resume:
-    'Boisson par boisson, plat par plat, cocktail par cocktail, menu par menu : on mesure exactement ce qui a été acheté et tout ce qui a été consommé (vendu, cuisine, menus, personnel). Le manquant réel tombe à la perte normale d’un bar, et le CA reconstitué par le fisc s’effondre.',
+    'Boisson par boisson, plat par plat, cocktail par cocktail, menu par menu : on mesure exactement ce qui a été acheté et tout ce qui a été consommé (vendu, cuisine, menus). Le manquant réel tombe à la perte normale d’un bar, et le CA reconstitué par le fisc s’effondre.',
   force: 'forte',
   apercu: [
     { label: 'Boissons passées au crible', valeur: String(BPD.disparuParBoisson.length) },
     { label: 'Perte d’exploitation', valeur: `${BPD.synthese.perte_exploitation_pct} %`, sub: 'des achats (estimation du mémoire de juillet 2026, non revendiquée)' },
   ],
   controleurDit: `Des boissons achetées ne se retrouveraient pas dans les ventes : le CA est reconstitué par les volumes, d’où ${formatEuro(BPD.synthese.fisc_ca_reconstitue)} reconstitués (× ${BPD.synthese.fisc_coef}).`,
-  demonstration: `On ne reconstitue pas, on mesure : chaque litre est rattaché à un usage (caisse, cuisine, menus, personnel, sur-versement, dégustation, crémant, freinte). La perte d’exploitation totale estimée en juillet 2026 (${BPD.synthese.perte_exploitation_pct} %) n’est plus revendiquée (point 3.10.2) ; le résiduel irréductible (casse, évaporation) n’est que ${BPD.synthese.perte_reelle_pct} %.`,
+  demonstration: `On ne reconstitue pas, on mesure : chaque litre est rattaché à un usage (caisse, cuisine, menus, sur-versement, dégustation, crémant, freinte). La perte d’exploitation totale estimée en juillet 2026 (${BPD.synthese.perte_exploitation_pct} %) n’est plus revendiquée (point 3.10.2) ; le résiduel irréductible (casse, évaporation) n’est que ${BPD.synthese.perte_reelle_pct} %.`,
   faitTomber: 'La reconstitution par les volumes de boissons',
   pieces: [
     ...piecesLiees('D', 'B', 'E'),
@@ -868,7 +868,7 @@ const boissonsV2: Analyse = {
       sousTitre: '199 factures fournisseur + caisse réelle + carte (doses) - chaque chiffre est exact et téléchargeable',
     },
     enClair(
-      'Pour chaque boisson, on compare ce qui a été **acheté** (factures) à **tout** ce qui a été consommé : vendu en caisse, utilisé en cuisine, servi dans les menus, et bu par le personnel. Les tableaux ci-dessous donnent les chiffres exacts, sans aucun arrondi de famille.',
+      'Pour chaque boisson, on compare ce qui a été **acheté** (factures) à **tout** ce qui a été consommé : vendu en caisse, utilisé en cuisine, servi dans les menus. Les tableaux ci-dessous donnent les chiffres exacts, sans aucun arrondi de famille.',
     ),
     {
       kind: 'tableau',
@@ -1012,8 +1012,12 @@ const boissonsV2: Analyse = {
       fichiers: [{ fichier: 'pieces-defense/Boissons-4-menus-par-periode.xlsx', label: 'Menus par période (XLSX)' }],
     },
     {
+      kind: 'note',
+      texte: '**Décompte retiré.** La société ne présente plus de décompte de la consommation du personnel et ne maintient pas les affirmations de sa réponse du 10 juillet 2026 sur ce point (réponse 2, point 3.10). Les chiffres ci-dessous sont ceux de ce mémoire, conservés pour mémoire ; ils ne sont pas soutenus.',
+    },
+    {
       kind: 'tableau',
-      titre: '5. La consommation du personnel et du chef (litres, coût, CA équivalent)',
+      titre: '5. Décompte de la consommation du personnel présenté en juillet 2026 (retiré)',
       minWidth: 660,
       colonnes: [
         { label: 'Poste' },
@@ -1034,7 +1038,7 @@ const boissonsV2: Analyse = {
     {
       kind: 'note',
       texte:
-        'Les colonnes « coût d’achat » et « CA équivalent » sont indicatives : ces volumes sont consommés, donc précisément **non vendus**. Pour l’alcool, seuls les 143 L du chef (Macvin + Picon) entrent dans la cascade. Les softs (Coca, jus, sirop, 1 913 L) ne sont **pas** un manquant d’alcool : ils sont **bouclés indépendamment** par le bilan des softs (achats − ventes au ticket − stock = consommation du personnel par différence, à partir des seules pièces dures).',
+        'Les colonnes « coût d’achat » et « CA équivalent » sont indicatives : ces volumes sont consommés, donc précisément **non vendus**. Ce décompte n’entre plus dans le bilan matière (point 3.10.3). Les softs (Coca, jus, sirop, 1 913 L) ne sont **pas** un manquant d’alcool : ils sont **bouclés indépendamment** par le bilan des softs (achats − ventes au ticket − stock = consommation du personnel par différence, à partir des seules pièces dures).',
     },
     {
       kind: 'tableau',
@@ -1071,6 +1075,10 @@ const boissonsV2: Analyse = {
     },
     consoPeriodeSection,
     {
+      kind: 'note',
+      texte: 'La ligne « Consommation du personnel » reproduit le décompte de juillet 2026, retiré (point 3.10.3).',
+    },
+    {
       kind: 'graphiqueEmpile',
       titre: 'La consommation est structurée à l’identique chaque exercice (litres d’alcool)',
       hauteur: 260,
@@ -1088,7 +1096,7 @@ const boissonsV2: Analyse = {
     {
       kind: 'note',
       texte:
-        'Ce tableau porte sur l’alcool (cohérent avec le reste de la page). La consommation du personnel n’y figure que pour sa part alcool (Macvin et Picon du chef, 143 L) ; les softs du personnel (Coca, jus, sirop) relèvent du bilan des softs, entièrement bouclé par ailleurs. Les sodas et eaux ne sont donc pas un manquant.',
+        'Ce tableau porte sur l’alcool (cohérent avec le reste de la page). La consommation du personnel y figurait pour sa part alcool (143 L, décompte de juillet 2026 retiré au point 3.10.3) ; les softs du personnel (Coca, jus, sirop) relèvent du bilan des softs, entièrement bouclé par ailleurs. Les sodas et eaux ne sont donc pas un manquant.',
     },
     {
       kind: 'piecejointe',
@@ -1135,7 +1143,6 @@ const boissonsV2: Analyse = {
       kind: 'piecejointe',
       intro: 'Données complètes de la page :',
       fichiers: [
-        { fichier: 'pieces-defense/Boissons-detail-complet.xlsx', label: 'Boissons - détail complet (toutes les tables)' },
         { fichier: 'pieces-defense/Consommation-personnel-et-offerts.xlsx', label: 'Conso personnel & offerts + perte réelle' },
       ],
     },
@@ -1145,7 +1152,6 @@ const boissonsV2: Analyse = {
       fichiers: [
         { fichier: 'pieces-defense/Methode-2-correction-mapping-Cubis.xlsx', label: 'Correction d’attribution (Cubis)' },
         { fichier: 'pieces-defense/Methode-3-bilan-softs.xlsx', label: 'Bilan des softs' },
-        { fichier: 'pieces-defense/Methode-4-conso-personnel-detail.xlsx', label: 'Conso personnel détaillée' },
         { fichier: 'pieces-defense/Methode-6-erreurs-quantite-DEL.xlsx', label: 'Erreurs de quantité (DEL)' },
       ],
     },
