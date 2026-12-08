@@ -143,10 +143,9 @@ function RappelInitial() {
         <Text size="sm" c="gray.8">
           Initialement notifié <strong>{formatEuro(totalPenalites)}</strong>, dont{' '}
           <strong>{formatEuro(amende1759)}</strong> d’amende de 100 % (art. 1759 CGI). Après la
-          désignation des bénéficiaires du 16 juin 2026 (art. 117 CGI), cette amende est{' '}
-          <strong>abandonnée</strong> et remplacée par la taxation personnelle des deux co-gérants
-          (propositions de rectification du 19 octobre 2026). L’ensemble reste suspendu au sort de la
-          reconstitution.
+          désignation des bénéficiaires du 16 juin 2026 (art. 117 CGI), le service a adressé des
+          propositions de rectification personnelles aux deux co-gérants (19 octobre 2026). L’ensemble
+          reste suspendu au sort de la reconstitution.
         </Text>
       </Group>
     </Paper>

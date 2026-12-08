@@ -3,11 +3,10 @@
 // Tous les chiffres et textes de synthèse du dossier vivent ici. Aucune valeur
 // ne doit être écrite en dur dans le JSX : la page lit exclusivement ce fichier.
 //
-// MISE À JOUR 10/2026 : après la désignation des bénéficiaires du 16/06/2026
-// (art. 117 CGI), l'amende de 100 % (art. 1759, 471 826 €) est ABANDONNÉE et
-// REMPLACÉE par la taxation personnelle des deux co-gérants (propositions de
-// rectification personnelles du 19/10/2026). L'exposition se lit désormais en
-// deux étages : société (213 148 €) + associés (369 648 €).
+// MISE À JOUR 12/2026 : après la désignation des bénéficiaires du 16/06/2026
+// (art. 117 CGI), le service a adressé des propositions de rectification
+// personnelles aux deux co-gérants (19/10/2026). L'amende de 100 % (art. 1759)
+// reste notifiée à la société (18/05/2026) ; voir le point 4.2.
 // =============================================================================
 
 /** Un poste de redressement / pénalité notifié par l'administration. */
@@ -34,7 +33,7 @@ export const totalPenalites: number = penalitesInitiales.reduce(
   0,
 )
 
-/** Montant de l'amende 1759 abandonnée après désignation des bénéficiaires. */
+/** Montant de l'amende 1759 notifiée à la société le 18/05/2026 (voir point 4.2). */
 export const amende1759: number = 471826
 
 // --- Étage 1 : la société (maintenu) -----------------------------------------
