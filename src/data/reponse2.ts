@@ -282,7 +282,7 @@ export const points: Point[] = [
     titre: '4.4 - La majoration de 40 % et les intérêts',
     positionService: '',
     reponseCourte:
-      'La majoration de 40 % (162 532 € : 58 823 € société, 54 914 € PASTEUR, 48 795 € BEHEM) repose sur une motivation copiée trois fois qui vise l\'IS et la TVA alors qu\'elle sanctionne l\'IR de chaque foyer, et sur une « latitude de dissimuler » qui n\'est pas un acte : la preuve du manquement délibéré de chaque intéressé (art. 1729 a CGI, L. 195 A LPF) n\'est pas rapportée ; les intérêts (16 143 €) suivent les droits.',
+      'La majoration de 40 % (58 823 € pour la société ; appliquée aussi aux impositions de 2023 à 2025 de chaque foyer) repose, pour les foyers, sur la motivation de la société, reprise avec trois ajouts identiques pour les deux associés, sans acte de dissimulation ni somme perçue rattachés à l’un ou à l’autre ; pour la société, sur l’importance et la répétition d’une reconstitution, sans compte, versement ni recette encaissée hors de ses comptes désignés. La preuve du manquement délibéré (art. 1729 CGI, L. 195 A LPF) n’est pas rapportée ; les intérêts suivent les droits.',
     statut: 'partiel',
   },
   {
