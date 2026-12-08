@@ -330,32 +330,6 @@ export const piecesReponse2: Document[] = [
     format: 'XLS',
   },
   {
-    id: 'PR2-2',
-    annexe: 'REPONSE2',
-    numero: 2,
-    titre: 'Chiffrage M. Thierry PASTEUR',
-    description:
-      'Recalcul du supplément d’impôt (196 945 €) année par année : base RCM, assiette IR, ' +
-      'IR / prélèvements sociaux / majoration de 40 % / intérêts.',
-    niveau: 'Analyse chiffrée',
-    periode: '2023-2025',
-    fichier: 'pieces-reponse-2/R2-chiffrage-pasteur.xlsx',
-    format: 'XLS',
-  },
-  {
-    id: 'PR2-3',
-    annexe: 'REPONSE2',
-    numero: 3,
-    titre: 'Chiffrage Mme Ghislaine BEHEM',
-    description:
-      'Recalcul du supplément d’impôt (172 703 €) année par année, avec le point de contrôle ' +
-      'de l’assiette sociale 2023 (86 407 €, sans le coefficient 1,25).',
-    niveau: 'Analyse chiffrée',
-    periode: '2023-2025',
-    fichier: 'pieces-reponse-2/R2-chiffrage-behem.xlsx',
-    format: 'XLS',
-  },
-  {
     id: 'PR2-4',
     annexe: 'REPONSE2',
     numero: 4,
