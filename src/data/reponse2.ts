@@ -288,11 +288,11 @@ export const points: Point[] = [
   {
     slug: 'pasteur-chiffrage', bloc: 'taxation', numero: '4.5',
     refCourrier: 'Proposition personnelle PASTEUR du 19/10/2026',
-    titre: '4.5 - Le chiffrage de M. Thierry PASTEUR',
+    titre: '4.5 - Les impositions de M. Thierry PASTEUR',
     positionService: '',
     reponseCourte:
-      'Le supplément de 196 945 € se recalcule à l\'euro près à partir de la reconstitution société (base 235 913 € = TTC ÷ 2, × 1,25, barème avec quotient plafonné, PS sans le 1,25, intérêts 0,20 %, 40 %) : il n\'a aucune autonomie et tombe avec elle (0 / 39 056 / 85 683 / 138 735 € selon que la reconstitution est annulée ou réduite de 75 / 50 / 25 %) ; la majoration de 40 % du foyer, 54 914 € (IR 38 292 € + PS 16 622 €), est motivée par un texte écrit pour l\'IS et la TVA de la société et doit être déchargée.',
-    enjeu: '196 945 €', statut: 'partiel',
+      'Les impositions notifiées au foyer de M. PASTEUR par les avis du 19/10/2026 (impôt sur le revenu et prélèvements sociaux 2023 à 2025, majoration de 40 %, intérêts de retard) procèdent des sommes réputées distribuées : elles suivent le sort des demandes des points 4.1 à 4.3 (abandon à titre principal, réduction à titre subsidiaire), et la majoration de 40 % fait l’objet des demandes du point 4.4.',
+    enjeu: 'Impositions 2023 à 2025', statut: 'partiel',
   },
   {
     slug: 'behem-chiffrage', bloc: 'taxation', numero: '4.6',
