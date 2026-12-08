@@ -264,7 +264,7 @@ export const points: Point[] = [
     titre: '4.2 - La désignation (art. 117) et le « maître de l’affaire »',
     positionService: '',
     reponseCourte:
-      'La désignation du 16/06/2026 (par avocat, 29 jours après la demande) prive l\'amende de 100 % de son fait générateur (471 826 €), sans fixer aucune proportion ; les propositions du 19/10/2026 répartissent ensuite 235 913 € par foyer d\'après le seul capital et attribuent « toute latitude » aux deux co-gérants, ce qui exclut la présomption réservée au « seul maître de l\'affaire » (CE n° 388887) et laisse au service une preuve d\'appréhension par foyer qu\'il n\'apporte pas, la part TVA (24 963 € par foyer, art. 109-1-2°) exigeant de surcroît la preuve d\'une mise à disposition (CE n° 433827).',
+      'Le service a reçu la désignation du 16/06/2026 et en a tiré l\'imposition des deux personnes désignées. Pour M. Thierry PASTEUR et Mme Ghislaine BEHEM, la désignation est une information non opposable (BOI-RPPM-RCM-10-20-20-40 § 360) : ils refusent les rehaussements, et le service doit prouver l\'appréhension, que ni la qualité d\'associé, ni les conditions d\'exploitation, ni la « toute latitude » écrite à l\'identique aux deux n\'établissent (CE n° 388887).',
     statut: 'partiel',
   },
   {
