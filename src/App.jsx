@@ -7,8 +7,6 @@ import Analyses from './pages/analyses/page'
 import AnalyseDetail from './pages/analyses/[slug]/page'
 
 
-import RenduFinal from './pages/rendu-final/page'
-import GriefDetail from './pages/rendu-final/[slug]/page'
 import Reponse1 from './pages/reponse-1/page'
 import Reponse1Detail from './pages/reponse-1/[slug]/page'
 import Reponse2 from './pages/reponse-2/page'
@@ -28,8 +26,6 @@ export default function App() {
         <Route path="analyses/:slug" element={<AnalyseDetail />} />
 
 
-        <Route path="rendu-final" element={<RenduFinal />} />
-        <Route path="rendu-final/:slug" element={<GriefDetail />} />
         <Route path="reponse-1" element={<Reponse1 />} />
         <Route path="reponse-1/:slug" element={<Reponse1Detail />} />
         <Route path="reponse-2" element={<Reponse2 />} />
