@@ -74,7 +74,7 @@ export const points: Point[] = [
     titre: 'Deux propositions personnelles, une liquidation nouvelle sur la même reconstitution',
     positionService: '',
     reponseCourte:
-      'Les deux propositions du 19/10/2026 recopient la reconstitution société et y greffent une liquidation personnelle (× 1,25, barème annoncé au PFU, prélèvements sociaux, 1727, 1729 recopié de la société) de 369 648 € sans prouver aucune appréhension : l\'exposition réelle est de 582 796 €, et chaque euro retranché à la reconstitution en retire mécaniquement aux trois contribuables.',
+      'Les deux propositions du 19/10/2026 reprennent la reconstitution de la société et y ajoutent, pour chaque associé, une imposition personnelle (coefficient de 1,25, barème, prélèvements sociaux, intérêts de retard, majoration de 40 %), soit 369 648 € pour les deux foyers, sans prouver aucune appréhension : chaque euro retranché à la reconstitution en retire aux trois contribuables.',
     enjeu: 'Exposition réelle 582 796 € (société 213 148 € + associés 369 648 €)',
     statut: 'partiel',
   },

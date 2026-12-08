@@ -283,32 +283,6 @@ export const contentieux: Document[] = [
     fichier: `${dossierContentieux}/Courrier_avocat_01-10-2026.pdf`,
     format: 'PDF',
   },
-  {
-    id: 'CT5',
-    annexe: 'CONTENTIEUX',
-    numero: 5,
-    titre: 'Proposition personnelle — M. PASTEUR — 19/10/2026',
-    description:
-      'Proposition de rectification personnelle notifiée à M. Thierry PASTEUR : taxation des ' +
-      'distributions en RCM (contre-analyse dans l’onglet Réponse).',
-    niveau: 'Document PDF',
-    periode: '2023-2025',
-    fichier: `${dossierContentieux}/Proposition_personnelle_PASTEUR_19-10-2026.pdf`,
-    format: 'PDF',
-  },
-  {
-    id: 'CT6',
-    annexe: 'CONTENTIEUX',
-    numero: 6,
-    titre: 'Proposition personnelle — Mme BEHEM — 19/10/2026',
-    description:
-      'Proposition de rectification personnelle notifiée à Mme Ghislaine BEHEM : taxation des ' +
-      'distributions en RCM (contre-analyse dans l’onglet Réponse).',
-    niveau: 'Document PDF',
-    periode: '2023-2025',
-    fichier: `${dossierContentieux}/Proposition_personnelle_BEHEM_19-10-2026.pdf`,
-    format: 'PDF',
-  },
 ]
 
 /**
@@ -316,32 +290,6 @@ export const contentieux: Document[] = [
  * Chaque chiffre est repris des propositions du 19/10/2026 et recalculé.
  */
 export const piecesReponse2: Document[] = [
-  {
-    id: 'PR2-1',
-    annexe: 'REPONSE2',
-    numero: 1,
-    titre: 'Distributions et majoration de 25 %',
-    description:
-      'Cascade TTC → TVA → HT → part par co-gérant → base RCM → assiette IR (× 1,25), par année, ' +
-      'avec contrôle de l’assiette des prélèvements sociaux (réserve QPC 2017-643/650).',
-    niveau: 'Analyse chiffrée',
-    periode: '2023-2025',
-    fichier: 'pieces-reponse-2/R2-distributions-et-majoration.xlsx',
-    format: 'XLS',
-  },
-  {
-    id: 'PR2-4',
-    annexe: 'REPONSE2',
-    numero: 4,
-    titre: 'Exposition consolidée et scénarios',
-    description:
-      'Exposition totale actuelle (société 213 148 € + associés 369 648 € = 582 796 €) et ' +
-      'chiffrage des trois scénarios de réduction.',
-    niveau: 'Analyse chiffrée',
-    periode: '2022-2025',
-    fichier: 'pieces-reponse-2/R2-exposition-et-scenarios.xlsx',
-    format: 'XLS',
-  },
   {
     id: 'PR2-5',
     annexe: 'REPONSE2',
