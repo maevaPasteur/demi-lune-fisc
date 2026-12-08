@@ -76,7 +76,7 @@ export const points: Point[] = [
     reponseCourte:
       'Les deux propositions du 19/10/2026 reprennent la reconstitution de la société et y ajoutent, pour chaque associé, une imposition personnelle (coefficient de 1,25, barème, prélèvements sociaux, intérêts de retard, majoration de 40 %), soit 369 648 € pour les deux foyers, sans prouver aucune appréhension ; elles n’ont pas d’autre mesure que la reconstitution.',
     enjeu: 'Impositions 2023 à 2025 des deux associés',
-    statut: 'partiel',
+    statut: 'demonte',
   },
   // ----------------------------------------------------------- BLOC 2 --
   {
@@ -85,7 +85,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'La contenance qu’on reproche n’est exigée par aucun texte : l’inventaire doit porter la quantité et la valeur de chaque élément (plan comptable général, art. 912-3), et les états de la société les portent, à quelques lignes près où la quantité est implicite ou coupée au scan. La contenance absente se lit, pour la quasi-totalité des lignes, sur les factures du fournisseur, et le service a attribué une contenance à chaque article de ses annexes 6 et 7. Les états existaient avant la proposition ; les imperfections qu’on y relève, en valeur comme en quantité, représentent en net, en valeur absolue, de 0,2 % à 2,2 % du stock inventorié selon la clôture et la lecture retenue (au plus 4,5 % en valeur brute au 31 mars 2023) et sont sans lien avec les achats ni avec les ventes : elles sont vénielles au sens de la doctrine administrative, et la gravité exigée pour écarter une comptabilité fait défaut.',
-    statut: 'partiel',
+    statut: 'demonte',
   },
   {
     slug: 'suppressions-de-notes', bloc: 'rejet',
@@ -93,7 +93,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'Le chiffre de 430 763,15 € n’est pas une mesure de recettes : ce sont 21 302 lignes d’articles retirés un par un, dont 32,0 % tiennent dans quatre lignes à quantité aberrante. La société assume le procédé montré au vérificateur (ressaisie sur une autre note, puis table d’origine vidée) et expose la population entière des tables vidées (2 359 tables, 180 003,94 €), ce que les annexes du service en rattachent à des notes encaissées et ce qu’elles laissent indéterminé. Au titre de ce motif, les courriers ne désignent ni vente encaissée et non déclarée, ni canal, ni montant ; les 37 tickets à 0,00 € porteurs de règlements sont exposés par la société elle-même (réponse, point 2.2.5 c).',
-    enjeu: 'Pilier n° 1 du rejet', statut: 'partiel',
+    enjeu: 'Pilier n° 1 du rejet', statut: 'demonte',
   },
   {
     slug: 'quantites-inferieures-a-un', bloc: 'rejet',
@@ -109,7 +109,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'Le grief n’est assorti d’aucun montant : 272 lignes de vente à prix nul sur 97 769 (0,28 %), dont 259 dans 136 notes réglées pour leur montant exact, valant 2 100,05 € sur trois exercices au prix le plus proche (0,165 % du chiffre d’affaires). Le service écrit que « le nombre d’articles à 0 € n’est pas significatif », tout en le jugeant « de nature à conforter le motif de rejet ». La non-saisie de l’offert n’affecte pas l’enregistrement des recettes, et le service l’a prise en compte par son forfait.',
-    statut: 'partiel',
+    statut: 'demonte',
   },
   {
     slug: 'erreurs-de-tva', bloc: 'rejet',
@@ -117,7 +117,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'Les bases négatives de la page 26 viennent de la colonne VAT_base, qui vaut sur chaque ligne le TTC du palier de taux moins le taux lu comme un montant en euros ; le « Total TVA » est un compteur lu sur la dernière ligne du fichier. La colonne « taux » des annexes C porte, sur chaque ligne, le taux de l’article de la ligne précédente : ce décalage explique 30 364 des 32 047 lignes que le service signale et l’hypothèse d’une « manipulation ». Il n’explique pas cinq articles liquidés, sur la période, à un taux inexact et constant, ce qui désigne le paramétrage de leur fiche ; la société les expose elle-même : 649,63 € de TVA sur trois ans (0,48 %), dont l’écart avec le compte 445710 est englobé par la minoration de TVA retenue. Le grief ne porte aucun rappel chiffré.',
-    statut: 'partiel',
+    statut: 'demonte',
   },
   {
     slug: 'fichiers-evenement-reglement', bloc: 'rejet',
@@ -157,7 +157,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'Le coefficient jugé « manifestement très bas » n’est rapporté à aucun référentiel et ne suffit pas, seul, au rejet. L’opération 3,85 × (1 − 0,15) = 3,2725 est exacte et concédée (la reconstitution reste 42 179 € sous ce repère sur trois ans), mais le facteur 0,85 tient pour vendue la part des achats d’alcool que le forfait ne couvre pas, ce qui suppose résolue la question en litige ; les coefficients reconstitués ne diffèrent de ceux de la caisse que par les liquides retenus.',
-    statut: 'partiel',
+    statut: 'demonte',
   },
   // ----------------------------------------------------------- BLOC 3 --
   {
@@ -174,7 +174,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'Le service divise le volume de vin par la dose de la carte comme si chaque verre servi contenait exactement 15 cl ; pour les vins nommés servis à partir de la bouteille, la gérante déclare (pièce n° 147, non datée ni signée dans sa version actuelle) que le client reçoit « la totalité » de ses 15 cl. La société retient pour ce seul verre la seule mesure publiée (18,28 cl, une estimation) et rien sur les autres régimes. Elle demande que la dose soit corrigée dans la méthode du service elle-même, sur ses annexes et à ses prix, hors du volume de la dégustation et dans la limite du stock : 399,4 verres et 141,4 pichets et bouteilles, 7 204 € de CA liquides (1 776 € sur 2022-2023) et 24 669 € de CA total reconstitué dans la méthode, au lieu des 720,5 L du mémoire du 10 juillet 2026, face à un service qui n’oppose aucune mesure.',
-    statut: 'partiel',
+    statut: 'demonte',
   },
   {
     slug: 'perte-de-biere', bloc: 'reconstitution',
@@ -182,7 +182,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'Le service oppose un taux de 30 % ; ses deux abattements se composent à 27,75 %. À ses propres doses, sa reconstitution de 2022-2023 valorise plus de bière (976,15 L) que les fûts n\'en contenaient (888,00 L), ses blocs Picon et limonade revendant la totalité du premier abattement. Pour ce seul exercice, la société demande de ramener la bière valorisée aux quantités nettes du service, et à titre subsidiaire au volume des fûts : 2 962,06 € et 913,45 € de chiffre d\'affaires liquides TTC avant forfaits, plus bas des montants calculés aux doses de Picon avancées au dossier. Elle ne demande rien au titre de la freinte, estimée à 121,3 L.',
-    statut: 'partiel',
+    statut: 'demonte',
   },
   {
     slug: 'perte-de-cremant', bloc: 'reconstitution',
@@ -190,7 +190,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'Le fond de bouteille du crémant est une perte couverte par le forfait de 15 % : aucune modification n’est demandée à son titre. Les arguments chiffrés du service (« Consommation > Disponible », 45,18 %) ne portent que sur le cumul du 10 juillet 2026, abandonné. Le bilan matière retient un fond de 20,1 L (conservation de trois jours au plus) ; l’écart restant n’a pas de cause établie. Seule correction demandée : la facture n° 507607, portée pour 18 bouteilles au lieu de 6 (− 9 L en 2023-2024, environ 567 € HT de chiffre d’affaires liquides).',
-    statut: 'partiel',
+    statut: 'demonte',
   },
   {
     slug: 'degustation-offerte', bloc: 'reconstitution',
@@ -198,7 +198,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'Dans la méthode du service, la larme de dégustation est un vin offert, que la tranche « offerts » du forfait de 15 % couvre : la société n’y demande rien. Au bilan matière, la dégustation est un poste calculé de 86,22 L : 4 851 couples note × vin nommé lus dans les ventes de caisse, une seule larme étant comptée pour les additions partagées d’une même table, à raison d’une larme de l’ordre de 2 cl déclarée par la gérante dans une pièce non datée ni signée dans sa version actuelle, bornés vin par vin et exercice par exercice par l’écart de stock calculé sur les achats facturés. La caisse établit les ventes, non la larme.',
-    statut: 'partiel',
+    statut: 'demonte',
   },
   {
     slug: 'alcool-de-cuisine', bloc: 'reconstitution',
@@ -206,7 +206,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'Aucune demande. Le service retranche lui-même, au titre de la cuisine, les six volumes qu’il invoque aux pages 65 à 69 de sa réponse (973,95 L sur trois exercices) ; nous les prenons tels qu’il les impute, sans en affirmer l’exactitude matérielle, et retirons les demandes de la réponse du 10 juillet 2026. Nous ne proposons aucune autre dose que celles du courriel des dirigeants et abandonnons l’hypothèse de 2 cl formulée pour le Calvados.',
-    statut: 'partiel',
+    statut: 'demonte',
   },
   {
     slug: 'alcool-plats-menus', bloc: 'reconstitution',
@@ -214,7 +214,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'Aucune demande. Le service écarte déjà de sa reconstitution, au titre des plats et des desserts, carte et menus confondus, 1 019,25 L tels qu’il les imprime (973,95 L pour les six volumes qu’il invoque aux pages 65 à 69 de sa réponse, 21,10 L pour les coupes glacées de son tableau (C), 24,20 L d’absinthe qu’il affecte à la confection de desserts) ; nous les prenons tels qu’il les impute, sans en affirmer l’exactitude matérielle, et retirons la demande de la réponse du 10 juillet 2026 au titre des menus (228,31 L), établie sur un tableau de calcul et non sur les cartes.',
-    statut: 'partiel',
+    statut: 'demonte',
   },
   {
     slug: 'variation-de-stock', bloc: 'reconstitution',
@@ -222,7 +222,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'Le point 9 est retiré (gain 0 €) : l’objection d’unité du service est exacte quant au mécanisme, le volume disponible de ses annexes 6 et 7 étant compté en quantités sans que la variation du stock en euros y entre, et les « environ 2 162 € » du mémoire du 10 juillet 2026 reposaient sur une convention de signe inversée. La variation de 2023-2024 (− 1 029,67 €) est égale, au centime, à la différence des récapitulatifs datés. Selon le service, les quantités de son disponible viennent des inventaires de la société, et le stock de boissons est stable au regard des achats (variation cumulée de 1,10 % à 1,48 % des achats). La société ne demande rien au titre de ce point.',
-    statut: 'partiel',
+    statut: 'demonte',
   },
   {
     slug: 'ventes-sans-achat', bloc: 'reconstitution',
@@ -230,7 +230,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'Pour les vins, le point 10 ne porte aucun euro (le service l’écrit p. 74). Les 12 950 cl de « Beaune blanc » additionnent, sous un code de caisse réaffecté le 05/05/2023, 3 pichets de blanc et 256 pichets de rosé maison acheté en BIB, que le service a tous comptés comme des pichets de blanc ; les tableaux de la page 75 impriment sous l’exercice 1 les volumes de 2024-2025 et répètent 2023-2024 sous l’exercice 3 ; le Bordeaux et le Nuits blanc ont leurs achats dans les annexes du service. Restent, et la société les expose : 9 pichets de blanc vendus pour une bouteille achetée sous le même code, dont 3 en avril 2023 sans achat ni stock identifié, et deux bouteilles de Bordeaux sorties sans vente enregistrée.',
-    statut: 'partiel',
+    statut: 'demonte',
   },
   {
     slug: 'abattements-et-pertes', bloc: 'reconstitution',
@@ -238,7 +238,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'Nous ne contestons pas le niveau du forfait de 15 % fixé par le service et ne demandons pas qu’il soit relevé ; ce forfait unique, appliqué une fois, ne peut être opposé qu’une fois à l’ensemble des postes qu’il couvre. Les chiffres de juillet 2026 (planchers, 1 505 L, 28,7 %, 8 010 €, 39 319 €) sont retirés, et aucune consommation du personnel n’est décomptée.',
-    statut: 'partiel',
+    statut: 'demonte',
   },
   {
     slug: 'extrapolation-cuisine', bloc: 'reconstitution',
@@ -246,7 +246,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'Le service ne mesure pas la cuisine : il multiplie le CA liquides retenu par le rapport lu au bas de ses annexes D (2,94 / 3,02 / 3,10) ; les 354 921 € de cuisine extrapolée au-delà de la cuisine enregistrée (75,2 % du rehaussement de 471 826 €) en sont, par construction, le produit et suivent toute correction des liquides. Les réductions demandées aux points 3.2, 3.3 et 3.4 (10 847 € de liquides avant abattements) en retirent 27 695 € de cuisine extrapolée et 36 915 € de total, sans cumul avec ces points. La société ne demande pas la substitution de la cuisine enregistrée et ne reprend pas l’affirmation de juillet 2026 selon laquelle les volumes corrigés ramèneraient le total sous le chiffre d’affaires déclaré.',
-    statut: 'partiel',
+    statut: 'demonte',
   },
   // ----------------------------------------------------------- BLOC 4 --
   {
@@ -256,7 +256,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'La distribution n\'a d\'autre mesure que la reconstitution : la base notifiée à chaque co-gérant (235 913 € sur trois ans, p. 62) est, à l\'euro près, la moitié des discordances TTC, sans compte courant, flux bancaire vers les associés ni enrichissement invoqués ; elle tombe si le rejet de la comptabilité est abandonné (partie 2), se réduit à défaut de 18 457,60 € par co-gérant (moitié des 36 915,19 € demandés dans la méthode du service, point 3.11), et la part fondée sur le 2° de l\'article 109 (10 210 / 7 427 / 7 326 € par co-gérant) exige une preuve de mise à disposition que le service ne rapporte pas (CE n° 491690).',
-    enjeu: 'Base des RCM notifiée (235 913 € par co-gérant sur trois ans, p. 62)', statut: 'partiel',
+    enjeu: 'Base des RCM notifiée (235 913 € par co-gérant sur trois ans, p. 62)', statut: 'demonte',
   },
   {
     slug: 'designation-117-maitre-affaire', bloc: 'taxation', numero: '4.2',
@@ -265,7 +265,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'Le service a reçu la désignation du 16/06/2026 et en a tiré l\'imposition des deux personnes désignées. Pour M. Thierry PASTEUR et Mme Ghislaine BEHEM, la désignation est une information non opposable (BOI-RPPM-RCM-10-20-20-40 § 360) : ils refusent les rehaussements, et le service doit prouver l\'appréhension, que ni la qualité d\'associé, ni les conditions d\'exploitation, ni la « toute latitude » écrite à l\'identique aux deux n\'établissent (CE n° 388887).',
-    statut: 'partiel',
+    statut: 'demonte',
   },
   {
     slug: 'majoration-25-pourcent', bloc: 'taxation', numero: '4.3',
@@ -274,7 +274,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'Le coefficient de 1,25 (art. 158-7-2° du CGI) est une règle d’assiette : il multiplie la base distribuée et n’a pas d’autre sort qu’elle. Dans la tranche à 41 % du barème, il coûte 10,25 centimes d’impôt par euro de base, 14,35 centimes avec la majoration de 40 % contestée au point 4.4 ; il tombe avec les distributions. Il est exclu de l’assiette des contributions sociales, exclusion que toute imposition devra conserver.',
-    statut: 'partiel',
+    statut: 'demonte',
   },
   {
     slug: 'manquement-delibere-personnel', bloc: 'taxation', numero: '4.4',
@@ -283,7 +283,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'La majoration de 40 % (58 823 € pour la société ; appliquée aussi aux impositions de 2023 à 2025 de chaque foyer) repose, pour les foyers, sur la motivation de la société, reprise avec trois ajouts identiques pour les deux associés, sans acte de dissimulation ni somme perçue rattachés à l’un ou à l’autre ; pour la société, sur l’importance et la répétition d’une reconstitution, sans compte, versement ni recette encaissée hors de ses comptes désignés. La preuve du manquement délibéré (art. 1729 CGI, L. 195 A LPF) n’est pas rapportée ; les intérêts suivent les droits.',
-    statut: 'partiel',
+    statut: 'demonte',
   },
   {
     slug: 'pasteur-chiffrage', bloc: 'taxation', numero: '4.5',
@@ -292,7 +292,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'Les impositions notifiées au foyer de M. PASTEUR par les avis du 19/10/2026 (impôt sur le revenu et prélèvements sociaux 2023 à 2025, majoration de 40 %, intérêts de retard) procèdent des sommes réputées distribuées : elles suivent le sort des demandes des points 4.1 à 4.3 (abandon à titre principal, réduction à titre subsidiaire), et la majoration de 40 % fait l’objet des demandes du point 4.4.',
-    enjeu: 'Impositions 2023 à 2025', statut: 'partiel',
+    enjeu: 'Impositions 2023 à 2025', statut: 'demonte',
   },
   {
     slug: 'behem-chiffrage', bloc: 'taxation', numero: '4.6',
@@ -301,7 +301,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'Les impositions notifiées au foyer de Mme BEHEM par les avis du 19/10/2026 (impôt sur le revenu et prélèvements sociaux 2023 à 2025, majoration de 40 %, intérêts de retard) procèdent des sommes réputées distribuées : elles suivent le sort des demandes des points 4.1 à 4.3 (abandon à titre principal, réduction à titre subsidiaire), et la majoration de 40 % fait l’objet des demandes du point 4.4.',
-    enjeu: 'Impositions 2023 à 2025', statut: 'partiel',
+    enjeu: 'Impositions 2023 à 2025', statut: 'demonte',
   },
   {
     slug: 'synthese-et-demande', bloc: 'taxation', numero: '4.7',
@@ -310,7 +310,7 @@ export const points: Point[] = [
     positionService: '',
     reponseCourte:
       'À titre principal, la société demande l’abandon du rejet de sa comptabilité (partie 2), seul moyen qui emporte la reconstitution et les impositions qui n’ont d’autre mesure qu’elle ; dans la méthode du service, dont elle ne soutient aucun vice de principe, elle demande 36 915,19 € de chiffre d’affaires total reconstitué en moins (point 3.11) ; elle demande l’abandon de la majoration de 40 % de 58 823 € indépendamment des droits (point 4.4). M. PASTEUR et Mme BEHEM, chacun dans sa procédure, demandent l’abandon des impositions notifiées le 19/10/2026, faute de distribution établie et de preuve de l’appréhension, et, à titre subsidiaire, leur réduction (points 4.1 à 4.6).',
-    enjeu: 'Société : 213 148 € de droits, intérêts et majoration de 40 %, hors amende de l’article 1759 ; associés : impositions 2023 à 2025', statut: 'partiel',
+    enjeu: 'Société : 213 148 € de droits, intérêts et majoration de 40 %, hors amende de l’article 1759 ; associés : impositions 2023 à 2025', statut: 'demonte',
   },
 ]
 
