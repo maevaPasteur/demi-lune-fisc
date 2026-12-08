@@ -273,7 +273,7 @@ export const points: Point[] = [
     titre: '4.3 - La majoration d’assiette de 25 %',
     positionService: '',
     reponseCourte:
-      'Le coefficient 1,25 est une règle d\'assiette légale (art. 158-7-2°, CC 2019-793 QPC), que le service a correctement tenue hors des prélèvements sociaux (vérifié sur les six foyers-années) et exactement liquidée (barème reproduit à l\'euro) : il ne dégage aucune réduction propre, et coûte 64 122 € aux deux foyers (45 802 € d\'impôt + 18 320 € de majoration) qui tombent avec la reconstitution qu\'il multiplie ; seul reste à vérifier le nombre de parts 2025 de M. PASTEUR (1,9 annoncé, 1,5 liquidé : 2 023 €).',
+      'Le coefficient de 1,25 (art. 158-7-2° du CGI) est une règle d’assiette : il multiplie la base distribuée et n’a pas d’autre sort qu’elle. Dans la tranche à 41 % du barème, il coûte 10,25 centimes d’impôt par euro de base, 14,35 centimes avec la majoration de 40 % contestée au point 4.4 ; il tombe avec les distributions. Il est exclu de l’assiette des contributions sociales, exclusion que toute imposition devra conserver.',
     statut: 'partiel',
   },
   {
