@@ -43,7 +43,7 @@ export default function GriefDetail() {
       <Stack gap="sm">
         {bloc && (
           <Text fw={700} size="sm" c="gold.7" tt="uppercase" style={{ letterSpacing: '0.12em' }}>
-            Bloc {bloc.numero} — {bloc.titre}
+            Bloc {bloc.numero} : {bloc.titre}
           </Text>
         )}
         <Title order={1} fz={{ base: 32, sm: 48 }} lh={1.05}>
