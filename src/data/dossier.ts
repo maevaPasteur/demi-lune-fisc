@@ -49,44 +49,10 @@ export const societe: PostePenalite[] = [
 
 export const totalSociete: number = societe.reduce((s, l) => s + l.montant, 0)
 
-// --- Étage 2 : les associés (taxation personnelle, 19/10/2026) ---------------
-export interface Associe {
-  nom: string
-  /** Supplément d'impôt notifié par année (IR + prélèvements sociaux). */
-  annees: { annee: string; montant: number }[]
-}
-
-export const associes: Associe[] = [
-  {
-    nom: 'M. Thierry PASTEUR',
-    annees: [
-      { annee: '2023', montant: 83391 },
-      { annee: '2024', montant: 56724 },
-      { annee: '2025', montant: 56830 },
-    ],
-  },
-  {
-    nom: 'Mme Ghislaine BEHEM',
-    annees: [
-      { annee: '2023', montant: 73859 },
-      { annee: '2024', montant: 48124 },
-      { annee: '2025', montant: 50720 },
-    ],
-  },
-]
-
-/** Total par associé. */
-export const totalParAssocie = (a: Associe): number =>
-  a.annees.reduce((s, x) => s + x.montant, 0)
-
-/** Total de la taxation personnelle des deux associés = 369 648 €. */
-export const totalAssocies: number = associes.reduce(
-  (s, a) => s + totalParAssocie(a),
-  0,
-)
-
-/** Exposition réelle actuelle = société + associés = 582 796 €. */
-export const totalActuel: number = totalSociete + totalAssocies
+// --- Étage 2 : les associés (propositions personnelles du 19/10/2026) ---------
+/** Impositions notifiées aux deux foyers ensemble (impôt sur le revenu et
+ *  prélèvements sociaux 2023 à 2025, majoration de 40 %, intérêts de retard). */
+export const totalAssocies: number = 369648
 
 /**
  * Compatibilité : certaines pages lisent encore `penalites`. On y expose le

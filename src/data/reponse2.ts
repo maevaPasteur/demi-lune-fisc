@@ -24,7 +24,7 @@ export const blocs: Bloc[] = [
     numero: 1,
     titre: 'La nouvelle offensive du 19 octobre 2026',
     sousTitre:
-      'Deux propositions de rectification personnelles notifiées à M. PASTEUR et à Mme BEHEM, qui recopient les griefs et la reconstitution du 18/05/2026 et imposent les distributions entre leurs mains.',
+      'Deux propositions de rectification personnelles notifiées à M. PASTEUR et à Mme BEHEM, qui reprennent les griefs et la reconstitution du 18/05/2026 et imposent les distributions entre leurs mains.',
   },
   {
     id: 'rejet',
@@ -43,9 +43,9 @@ export const blocs: Bloc[] = [
   {
     id: 'taxation',
     numero: 4,
-    titre: 'La taxation personnelle de Thierry et Ghislaine',
+    titre: 'La taxation personnelle des associés',
     sousTitre:
-      'Distributions (art. 109), désignation (art. 117) et maître de l’affaire, majoration d’assiette de 25 %, majoration de 40 %, chiffrage de chaque associé : le cœur du nouveau, démonté avec la jurisprudence vérifiée.',
+      'Distributions (art. 109), désignation (art. 117) et preuve de l’appréhension, majoration d’assiette de 25 %, majoration de 40 %, impositions de chaque foyer.',
   },
 ]
 
@@ -71,11 +71,11 @@ export const points: Point[] = [
   {
     slug: 'cadre-19-octobre', bloc: 'offensive',
     refCourrier: C19 + ' (PASTEUR & BEHEM)',
-    titre: 'Deux propositions personnelles, une liquidation nouvelle sur la même reconstitution',
+    titre: 'Deux propositions personnelles, une imposition nouvelle sur la même reconstitution',
     positionService: '',
     reponseCourte:
-      'Les deux propositions du 19/10/2026 reprennent la reconstitution de la société et y ajoutent, pour chaque associé, une imposition personnelle (coefficient de 1,25, barème, prélèvements sociaux, intérêts de retard, majoration de 40 %), soit 369 648 € pour les deux foyers, sans prouver aucune appréhension : chaque euro retranché à la reconstitution en retire aux trois contribuables.',
-    enjeu: 'Exposition réelle 582 796 € (société 213 148 € + associés 369 648 €)',
+      'Les deux propositions du 19/10/2026 reprennent la reconstitution de la société et y ajoutent, pour chaque associé, une imposition personnelle (coefficient de 1,25, barème, prélèvements sociaux, intérêts de retard, majoration de 40 %), soit 369 648 € pour les deux foyers, sans prouver aucune appréhension ; elles n’ont pas d’autre mesure que la reconstitution.',
+    enjeu: 'Impositions 2023 à 2025 des deux associés',
     statut: 'partiel',
   },
   // ----------------------------------------------------------- BLOC 2 --
@@ -305,12 +305,12 @@ export const points: Point[] = [
   },
   {
     slug: 'synthese-et-demande', bloc: 'taxation', numero: '4.7',
-    refCourrier: 'Synthèse de la Réponse 2',
-    titre: '4.7 - Exposition réelle et demandes',
+    refCourrier: 'Synthèse de la réponse 2',
+    titre: '4.7 - Synthèse des demandes',
     positionService: '',
     reponseCourte:
-      'Les dix motifs du rejet ne désignent aucune recette occultée et la reconstitution extrapole 75,2 % de son rehaussement : nous demandons l\'abandon des 582 796 € (société 213 148 €, foyers 369 648 €), la constatation de l\'abandon de l\'amende de 100 % (471 826 €), subsidiairement la réduction poste par poste répercutée sur la base de chaque foyer (176 935 / 117 957 / 58 978 € à 25 / 50 / 75 %), en tout état de cause la décharge des majorations de 40 % (162 532 €) et le retrait de la part TVA (49 926 €) de la base distribuée, avec saisine de la commission sur les seules questions de fait.',
-    enjeu: 'Total en jeu 582 796 €', statut: 'partiel',
+      'À titre principal, la société demande l’abandon du rejet de sa comptabilité (partie 2), seul moyen qui emporte la reconstitution et les impositions qui n’ont d’autre mesure qu’elle ; dans la méthode du service, dont elle ne soutient aucun vice de principe, elle demande 36 915,19 € de chiffre d’affaires total reconstitué en moins (point 3.11) ; elle demande l’abandon de la majoration de 40 % de 58 823 € indépendamment des droits (point 4.4). M. PASTEUR et Mme BEHEM, chacun dans sa procédure, demandent l’abandon des impositions notifiées le 19/10/2026, faute de distribution établie et de preuve de l’appréhension, et, à titre subsidiaire, leur réduction (points 4.1 à 4.6).',
+    enjeu: 'Société : 213 148 € de droits, intérêts et majoration de 40 %, hors amende de l’article 1759 ; associés : impositions 2023 à 2025', statut: 'partiel',
   },
 ]
 

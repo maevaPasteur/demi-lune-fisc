@@ -23,14 +23,11 @@ import {
   type Icon,
 } from '@tabler/icons-react'
 import {
-  associes,
   cascade,
   controle,
   delai,
   societe,
-  totalActuel,
   totalAssocies,
-  totalParAssocie,
   totalPenalites,
   totalSociete,
   amende1759,
@@ -101,9 +98,9 @@ function CartesStats() {
   return (
     <SimpleGrid cols={{ base: 1, sm: 2, lg: 3 }} spacing="lg">
       <StatCard
-        label="Exposition actuelle"
-        value={formatEuro(totalActuel)}
-        sub="Société + associés (après désignation)"
+        label="Droits, intérêts et majoration de 40 %"
+        value={formatEuro(totalSociete)}
+        sub="Société, notifiés le 18/05/2026, hors amende de l’article 1759 (point 4.2)"
         icon={IconReceiptEuro}
         highlight
       />
@@ -186,7 +183,6 @@ function LigneMontant({
 
 const COULEUR_IS = 'var(--mantine-color-gold-6)'
 const COULEUR_TVA = 'var(--mantine-color-blue-6)'
-const COULEUR_ASSOCIE = '#b4452e'
 
 function couleurSociete(poste: string): string {
   return /tva/i.test(poste) ? COULEUR_TVA : COULEUR_IS
@@ -251,10 +247,10 @@ function BlocAssocies() {
           </ThemeIcon>
           <div>
             <Title order={3} fz={24}>
-              Niveau associés : taxation personnelle
+              Niveau associés : impositions personnelles
             </Title>
             <Text size="sm" c="dimmed">
-              Distributions imposées en RCM (propositions du 19/10/2026)
+              Impositions des deux foyers ensemble (propositions du 19/10/2026)
             </Text>
           </div>
         </Group>
@@ -263,62 +259,12 @@ function BlocAssocies() {
         </Text>
       </Group>
 
-      <div className={`${classes.row} ${classes.head}`}>
-        <Text size="xs" tt="uppercase" c="dimmed" fw={600} style={{ letterSpacing: '0.06em' }}>
-          Associé (supplément d’impôt total)
-        </Text>
-        <Text size="xs" tt="uppercase" c="dimmed" fw={600} className={classes.part} style={{ letterSpacing: '0.06em' }}>
-          Part
-        </Text>
-        <Text size="xs" tt="uppercase" c="dimmed" fw={600} ta="right" style={{ letterSpacing: '0.06em' }}>
-          Montant
-        </Text>
-      </div>
-
-      {associes.map((a) => (
-        <LigneMontant
-          key={a.nom}
-          poste={`${a.nom}  (${a.annees.map((x) => x.annee).join(' · ')})`}
-          montant={totalParAssocie(a)}
-          total={totalAssocies}
-          color={COULEUR_ASSOCIE}
-        />
-      ))}
-
       <Text size="xs" c="dimmed" mt="md" fs="italic">
-        Chaque supplément cumule l’impôt sur le revenu (barème, assiette majorée de 25 %), la
-        CSG/CRDS, le prélèvement de solidarité, la majoration de 40 % (art. 1729) et les intérêts.
-        Base distribuée identique pour les deux foyers (50 / 50). Détail et recalcul en Réponse 2.
+        Impôt sur le revenu et prélèvements sociaux 2023 à 2025, majoration de 40 % et intérêts de
+        retard, notifiés par les avis joints aux propositions du 19 octobre 2026 ; montant des deux
+        foyers ensemble. Les impositions de chaque foyer sont désignées aux points 4.5 et 4.6 de la
+        réponse 2.
       </Text>
-    </Paper>
-  )
-}
-
-// --- Total consolidé ----------------------------------------------------------
-function TotalConsolide() {
-  return (
-    <Paper
-      p="xl"
-      radius="lg"
-      style={{
-        background:
-          'linear-gradient(135deg, var(--mantine-color-gold-7) 0%, var(--mantine-color-gold-9) 100%)',
-        border: 'none',
-      }}
-    >
-      <Group justify="space-between" align="center" wrap="wrap" gap="md">
-        <div>
-          <Text size="xs" tt="uppercase" c="gold.1" fw={600} style={{ letterSpacing: '0.08em' }}>
-            Exposition totale actuelle
-          </Text>
-          <Text c="gold.1" size="sm" mt={4}>
-            Société {formatEuro(totalSociete)} + associés {formatEuro(totalAssocies)}
-          </Text>
-        </div>
-        <Text ff="heading" fw={700} fz={{ base: 34, sm: 44 }} c="white" lh={1}>
-          {formatEuro(totalActuel)}
-        </Text>
-      </Group>
     </Paper>
   )
 }
@@ -438,7 +384,6 @@ export default function Home() {
       <Stack gap="lg">
         <BlocSociete />
         <BlocAssocies />
-        <TotalConsolide />
       </Stack>
 
       <CompteurDelai />
