@@ -203,7 +203,7 @@ function BlocSociete() {
           </ThemeIcon>
           <div>
             <Title order={3} fz={24}>
-              Niveau société — SARL LA DEMI-LUNE
+              Niveau société : SARL LA DEMI-LUNE
             </Title>
             <Text size="sm" c="dimmed">
               Droits et majorations maintenus (IS, TVA, 1729, intérêts)
@@ -251,7 +251,7 @@ function BlocAssocies() {
           </ThemeIcon>
           <div>
             <Title order={3} fz={24}>
-              Niveau associés — taxation personnelle
+              Niveau associés : taxation personnelle
             </Title>
             <Text size="sm" c="dimmed">
               Distributions imposées en RCM (propositions du 19/10/2026)

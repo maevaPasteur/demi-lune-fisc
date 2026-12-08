@@ -83,7 +83,7 @@ export default function Reponse2() {
           de comptabilité et la reconstitution de la proposition « société » du 18 mai 2026, puis
           imposent entre leurs mains, en revenus de capitaux mobiliers, les recettes réputées
           dissimulées. Cet onglet suit leur ordre exact : il renvoie à la Réponse 1 pour les griefs
-          déjà réfutés, et démonte <strong>pièce à l’appui</strong> ce qui est nouveau — la taxation
+          déjà réfutés, et démonte <strong>pièce à l’appui</strong> ce qui est nouveau : la taxation
           personnelle des deux associés.
         </Text>
       </Stack>

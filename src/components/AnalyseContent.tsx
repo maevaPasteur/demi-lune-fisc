@@ -491,7 +491,7 @@ function JoursPartagesView({ section }: { section: Extract<Section, { kind: 'jou
               <div>
                 <Text fw={700} size="sm" mb={2}>Opérations justificatives reconstituées ({jour.reconciliation.nb_tables_partagees} notes partagées)</Text>
                 <Text size="xs" c="dimmed" mb={8}>
-                  Chaque partage de table ou passage au forfait, avec les suppressions <b>concomitantes</b> (rapprochement par l’heure — hypothèse, pas un identifiant).
+                  Chaque partage de table ou passage au forfait, avec les suppressions <b>concomitantes</b> (rapprochement par l’heure ; hypothèse, pas un identifiant).
                 </Text>
                 <Stack gap={6}>
                   {jour.reconciliation.evenements.map((e, i) => (
