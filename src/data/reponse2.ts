@@ -255,8 +255,8 @@ export const points: Point[] = [
     titre: '4.1 - Le principe : des distributions sans existence propre',
     positionService: '',
     reponseCourte:
-      'La distribution n\'existe que par la reconstitution : 235 913 € par foyer = moitié des discordances TTC, sans flux, compte courant ni enrichissement ; si la reconstitution tombe, les 369 648 € de suppléments personnels tombent, si elle est réduite la base baisse d\'autant ; en tout état de cause la TVA rappelée (24 963 € par foyer, 49 926 € pour les deux) sort de la base (CE n° 491690) et la clé de 50/50 entre deux co-gérants n\'est pas prouvée (CE n° 388887).',
-    enjeu: 'Base des RCM imposés (235 913 € par foyer)', statut: 'partiel',
+      'La distribution n\'a d\'autre mesure que la reconstitution : la base notifiée à chaque co-gérant (235 913 € sur trois ans, p. 62) est, à l\'euro près, la moitié des discordances TTC, sans compte courant, flux bancaire vers les associés ni enrichissement invoqués ; elle tombe si le rejet de la comptabilité est abandonné (partie 2), se réduit à défaut de 18 457,60 € par co-gérant (moitié des 36 915,19 € demandés dans la méthode du service, point 3.11), et la part fondée sur le 2° de l\'article 109 (10 210 / 7 427 / 7 326 € par co-gérant) exige une preuve de mise à disposition que le service ne rapporte pas (CE n° 491690).',
+    enjeu: 'Base des RCM notifiée (235 913 € par co-gérant sur trois ans, p. 62)', statut: 'partiel',
   },
   {
     slug: 'designation-117-maitre-affaire', bloc: 'taxation', numero: '4.2',
