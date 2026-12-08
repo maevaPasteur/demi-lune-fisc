@@ -297,11 +297,11 @@ export const points: Point[] = [
   {
     slug: 'behem-chiffrage', bloc: 'taxation', numero: '4.6',
     refCourrier: 'Proposition personnelle BEHEM du 19/10/2026',
-    titre: '4.6 - Le chiffrage de Mme Ghislaine BEHEM',
+    titre: '4.6 - Les impositions de Mme Ghislaine BEHEM',
     positionService: '',
     reponseCourte:
-      'Le supplément de 172 703 € notifié à Mme BEHEM est recalculé et reproduit à l\'euro près (42 lignes, 0 écart) ; il n\'a aucune base propre (discordance TTC de la reconstitution ÷ 2), il est liquidé sur la seule part HT (210 950 €) contre 235 913 € annoncés, il porte deux totaux pour 2024 (48 124 / 50 334 €), et sa majoration de 40 % (48 795 €) est motivée par renvoi à l\'IS et à la TVA de la société pour des exercices « 2022 et 2023 ».',
-    enjeu: '172 703 €', statut: 'partiel',
+      'Les impositions notifiées au foyer de Mme BEHEM par les avis du 19/10/2026 (impôt sur le revenu et prélèvements sociaux 2023 à 2025, majoration de 40 %, intérêts de retard) procèdent des sommes réputées distribuées : elles suivent le sort des demandes des points 4.1 à 4.3 (abandon à titre principal, réduction à titre subsidiaire), et la majoration de 40 % fait l’objet des demandes du point 4.4.',
+    enjeu: 'Impositions 2023 à 2025', statut: 'partiel',
   },
   {
     slug: 'synthese-et-demande', bloc: 'taxation', numero: '4.7',
